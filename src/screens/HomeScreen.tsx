@@ -742,7 +742,7 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
                   Class 1 Electrical Contractor in Karnataka
                 </h2>
                 <p className="font-body-md text-[#44474c] max-w-3xl leading-relaxed">
-                  <strong>Ananya Electrical Solutions</strong> is a Government of Karnataka Licensed Super Grade Electrical Contractor with over 5 years of specialized expertise dedicated to safety, statutory compliance, and customer satisfaction. Since 2020, <strong>Ananya Electrical Solutions</strong> has delivered Turnkey solutions, Design, Installation, Testing, and Commissioning of HT/LT electrical and solar power systems throughout Bengaluru and Karnataka.
+                  <strong>Ananya Electrical Solutions</strong> is a Government Licensed Class 1 Electrical Contractor with over 6 years of specialized expertise dedicated to safety, statutory compliance, and customer satisfaction. Since 2020, <strong>Ananya Electrical Solutions</strong> has delivered Turnkey solutions, Design, Installation, Testing, and Commissioning of HT/LT electrical and solar power systems throughout Bengaluru and Karnataka.
                 </p>
               </div>
             </div>
