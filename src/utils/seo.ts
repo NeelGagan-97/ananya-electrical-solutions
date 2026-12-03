@@ -95,7 +95,7 @@ export const SEO_ROUTE_CONFIG: Record<NavigationTab, RouteSeoMetadata> = {
     canonicalUrl: 'https://ananyaelectricalsolutions.com/',
     title: 'Ananya Electrical Solutions',
     description:
-      'Government of Karnataka Licensed Super Grade Electrical Contractor headquartered in Sahakarnagar, Bengaluru. Turnkey 11kV–110kV substations, HT/LT panels, BESCOM & CEIG approvals, industrial wiring, and rooftop solar across Karnataka.',
+      'A Government Licensed Class 1 Electrical Contractor based in Sahakarnagar, Bengaluru. Turnkey Electrical Solutions for Residential, Commercial and Industrial Projects, including 11kV–220kV substations, HT/LT transformers and switchgear, BESCOM and CEIG approvals, industrial electrical installations, and rooftop solar systems across Karnataka.',
     h1: 'Ananya Electrical Solutions',
     primaryKeyword: 'Electrical contractor in Karnataka',
     secondaryKeywords: [
