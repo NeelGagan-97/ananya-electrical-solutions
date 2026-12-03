@@ -270,7 +270,7 @@ async function handleZohoCallback(request: Request, env: Env): Promise<Response>
 const ROUTE_METADATA: Record<string, { title: string; description: string; canonical: string }> = {
   "/": {
     title: "Ananya Electrical Solutions",
-    description: "Government of Karnataka Licensed Super Grade Electrical Contractor headquartered in Sahakarnagar, Bengaluru. Turnkey 11kV–110kV substations, HT/LT panels, BESCOM & CEIG approvals, industrial wiring, and rooftop solar across Karnataka.",
+    description: "A Government Licensed Class 1 Electrical Contractor based in Sahakarnagar, Bengaluru. Turnkey Electrical Solutions for Residential, Commercial and Industrial Projects, including 11kV–220kV substations, HT/LT transformers and switchgear, BESCOM and CEIG approvals, industrial electrical installations, and rooftop solar systems across Karnataka.",
     canonical: "https://ananyaelectricalsolutions.com/",
   },
   "/home": {
