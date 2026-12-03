@@ -417,7 +417,7 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
               </div>
 
               <p className="font-body-lg text-slate-200 max-w-2xl drop-shadow-sm [text-wrap:pretty]">
-                Welcome to <strong className="text-white">Ananya Electrical Solutions</strong> — Government of Karnataka Licensed Super Grade Electrical Contractors headquartered in Sahakarnagar, Bengaluru. We deliver turnkey 11kV–110kV Substations, HT/LT power transformers and switchgear panels, BESCOM &amp; CEIG statutory approvals, industrial plant wiring, and high-efficiency rooftop solar installations across Karnataka.
+                Welcome to <strong className="text-white">Ananya Electrical Solutions</strong>, a Government Licensed Class 1 Electrical Contractor based in Sahakarnagar, Bengaluru. We provide turnkey electrical solutions for residential, commercial, and industrial projects, including 11kV–220kV substations, HT/LT transformers and switchgear, BESCOM and CEIG approvals, industrial electrical installations, and rooftop solar systems across Karnataka.
               </p>
 
               {/* Primary Lead Conversion CTAs: Get a Quote, Call Now, WhatsApp (Reserved height prevents CLS) */}
