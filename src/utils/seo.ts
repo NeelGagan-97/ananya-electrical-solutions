@@ -93,10 +93,10 @@ export const SEO_ROUTE_CONFIG: Record<NavigationTab, RouteSeoMetadata> = {
     tab: 'home',
     path: '/',
     canonicalUrl: 'https://ananyaelectricalsolutions.com/',
-    title: 'Ananya Electrical Solutions | Electrical & Solar Contractor Karnataka',
+    title: 'Ananya Electrical Solutions',
     description:
-      'Government-licensed Super Grade electrical contractor headquartered in Bengaluru, serving major cities and towns across Karnataka. HT/LT substations, industrial wiring, BESCOM & CEIG approvals, and rooftop solar.',
-    h1: 'Super Grade Electrical & Solar Contractor Serving Karnataka',
+      'Government-licensed Class 1 electrical contractor headquartered in Bengaluru, serving major cities and towns across Karnataka. HT/LT substations, industrial wiring, BESCOM & CEIG approvals, and rooftop solar.',
+    h1: 'Ananya Electrical Solutions',
     primaryKeyword: 'Electrical contractor in Karnataka',
     secondaryKeywords: [
       'Super Grade electrical contractor Karnataka',
@@ -434,6 +434,7 @@ export function applyRouteSeo(tab: NavigationTab) {
 
   // 4. OpenGraph & Twitter Card Tags
   setOrCreateMeta('meta[property="og:title"]', 'property', 'og:title', meta.title);
+  setOrCreateMeta('meta[property="og:site_name"]', 'property', 'og:site_name', BUSINESS_NAP.name);
   setOrCreateMeta('meta[property="og:description"]', 'property', 'og:description', meta.description);
   setOrCreateMeta('meta[property="og:url"]', 'property', 'og:url', meta.canonicalUrl);
   setOrCreateMeta('meta[name="twitter:title"]', 'name', 'twitter:title', meta.title);

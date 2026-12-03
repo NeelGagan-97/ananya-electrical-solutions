@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect, useRef } from 'react';
 import { NavigationTab } from '../types';
 import { BUSINESS_NAP, trackConversionEvent } from '../utils/seo';
 import { openAesEnquiryHub } from './forms/events';
@@ -21,6 +21,32 @@ export const Navbar: React.FC<NavbarProps> = ({
   const [mobileModelOpen, setMobileModelOpen] = useState(false);
   const [servicesDropdownOpen, setServicesDropdownOpen] = useState(false);
   const [mobileServicesOpen, setMobileServicesOpen] = useState(false);
+  const desktopNavRef = useRef<HTMLElement | null>(null);
+
+  useEffect(() => {
+    if (!modelDropdownOpen && !servicesDropdownOpen) return;
+
+    const handleClickOutside = (event: MouseEvent) => {
+      if (desktopNavRef.current && !desktopNavRef.current.contains(event.target as Node)) {
+        setModelDropdownOpen(false);
+        setServicesDropdownOpen(false);
+      }
+    };
+
+    const handleKeyDown = (event: KeyboardEvent) => {
+      if (event.key === 'Escape') {
+        setModelDropdownOpen(false);
+        setServicesDropdownOpen(false);
+      }
+    };
+
+    document.addEventListener('mousedown', handleClickOutside);
+    document.addEventListener('keydown', handleKeyDown);
+    return () => {
+      document.removeEventListener('mousedown', handleClickOutside);
+      document.removeEventListener('keydown', handleKeyDown);
+    };
+  }, [modelDropdownOpen, servicesDropdownOpen]);
 
   const remainingNavLinks: {
     tab?: NavigationTab;
@@ -94,15 +120,16 @@ export const Navbar: React.FC<NavbarProps> = ({
         </div>
 
         {/* Desktop Navigation Links */}
-        <nav className="hidden xl:flex items-center justify-center gap-0.5 xl:gap-1 2xl:gap-1.5 shrink-0">
+        <nav ref={desktopNavRef} className="hidden xl:flex items-center justify-center gap-0.5 xl:gap-1 2xl:gap-1.5 shrink-0">
           {/* 3D Model Dropdown */}
-          <div
-            className="relative"
-            onMouseEnter={() => setModelDropdownOpen(true)}
-            onMouseLeave={() => setModelDropdownOpen(false)}
-          >
+          <div className="relative">
             <button
-              onClick={() => setModelDropdownOpen(!modelDropdownOpen)}
+              aria-expanded={modelDropdownOpen}
+              aria-haspopup="true"
+              onClick={() => {
+                setServicesDropdownOpen(false);
+                setModelDropdownOpen((open) => !open);
+              }}
               className={`h-9 px-1.5 xl:px-2 2xl:px-2.5 text-[11.5px] xl:text-[12px] 2xl:text-[12.5px] font-semibold transition-all rounded-lg whitespace-nowrap cursor-pointer inline-flex items-center justify-center gap-1 leading-none ${
                 currentTab === 'residential-layout-3d' ||
                 currentTab === 'residential-3d' ||
@@ -284,7 +311,10 @@ export const Navbar: React.FC<NavbarProps> = ({
             <button
               aria-expanded={servicesDropdownOpen}
               aria-haspopup="true"
-              onClick={() => setServicesDropdownOpen((open) => !open)}
+              onClick={() => {
+                setModelDropdownOpen(false);
+                setServicesDropdownOpen((open) => !open);
+              }}
               className={`h-9 px-1.5 xl:px-2 2xl:px-2.5 text-[11.5px] xl:text-[12px] 2xl:text-[12.5px] font-semibold transition-all rounded-lg whitespace-nowrap cursor-pointer inline-flex items-center justify-center gap-1 leading-none ${
                 currentTab === 'services' || currentTab === 'electrical' || currentTab === 'solar-solutions'
                   ? 'bg-[#dce9ff] text-[#0b1c30] font-bold shadow-xs'
@@ -427,6 +457,8 @@ export const Navbar: React.FC<NavbarProps> = ({
               <button
                 key={`${item.tab || 'action'}-${item.label}`}
                 onClick={() => {
+                  setModelDropdownOpen(false);
+                  setServicesDropdownOpen(false);
                   if (item.isEnquiryHub) {
                     openAesEnquiryHub();
                   } else if (item.tab) {

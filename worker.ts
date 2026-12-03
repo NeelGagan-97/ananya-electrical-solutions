@@ -270,7 +270,12 @@ async function handleZohoCallback(request: Request, env: Env): Promise<Response>
 const ROUTE_METADATA: Record<string, { title: string; description: string; canonical: string }> = {
   "/": {
     title: "Ananya Electrical Solutions",
-    description: "Government-licensed Super Grade electrical contractor headquartered in Bengaluru, serving major cities and towns across Karnataka. HT/LT substations, industrial wiring, BESCOM & CEIG approvals, and rooftop solar.",
+    description: "Government-licensed Class 1 electrical contractor headquartered in Bengaluru, serving major cities and towns across Karnataka. HT/LT substations, industrial wiring, BESCOM & CEIG approvals, and rooftop solar.",
+    canonical: "https://ananyaelectricalsolutions.com/",
+  },
+  "/home": {
+    title: "Ananya Electrical Solutions",
+    description: "Government-licensed Class 1 electrical contractor headquartered in Bengaluru, serving major cities and towns across Karnataka. HT/LT substations, industrial wiring, BESCOM & CEIG approvals, and rooftop solar.",
     canonical: "https://ananyaelectricalsolutions.com/",
   },
   "/services": {
@@ -448,6 +453,11 @@ export default {
       .on('meta[property="og:title"]', {
         element(element: RewriterElement) {
           element.setAttribute("content", metadata.title);
+        },
+      })
+      .on('meta[property="og:site_name"]', {
+        element(element: RewriterElement) {
+          element.setAttribute("content", "Ananya Electrical Solutions");
         },
       })
       .on('meta[property="og:description"]', {
