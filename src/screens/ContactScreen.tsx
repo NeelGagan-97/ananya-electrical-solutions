@@ -130,7 +130,7 @@ export const ContactScreen: React.FC<ContactScreenProps> = ({ inquiries, onSaveI
       <section
         className="w-full text-white py-14 lg:py-16 px-6 lg:px-12 border-b border-slate-800 bg-cover bg-center"
         style={{
-          backgroundImage: "linear-gradient(rgba(11, 25, 44, 0.48), rgba(11, 25, 44, 0.62)), url('/assets/transformer.jpg')",
+          backgroundImage: "linear-gradient(rgba(11, 25, 44, 0.48), rgba(11, 25, 44, 0.62)), url('/assets/Power_transformer_inside_electri…_076e2870_2K.png')",
           backgroundSize: 'cover',
           backgroundPosition: 'center',
         }}
