@@ -874,7 +874,7 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
                 spec: 'Form-4b ACB Panels & Busduct Trunking',
                 image: ASSETS.project1,
                 badge: 'Industrial Panels',
-                tab: 'electrical' as NavigationTab,
+                tab: 'services' as NavigationTab,
                 sectionId: undefined as string | undefined
               },
               {
