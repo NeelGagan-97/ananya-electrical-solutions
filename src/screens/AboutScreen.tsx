@@ -108,7 +108,7 @@ export const AboutScreen: React.FC<AboutScreenProps> = ({ onOpenConsultation }) 
               <span>Headquartered at Sahakarnagar, Bengaluru • Serving All 31 Districts</span>
             </div>
             <h1 className="font-display-xl text-white font-extrabold tracking-tight">
-              About Ananya Electrical Solutions — Super Grade Electrical Contractor in Bengaluru
+              Class 1 Electrical Contractor in Bengaluru
             </h1>
             <p className="font-body-lg text-slate-300 max-w-2xl leading-relaxed">
               Headquartered at {BUSINESS_NAP.fullAddress}, <strong className="text-white">Ananya Electrical Solutions</strong> is a Government of Karnataka Licensed Super Grade Electrical Contractor delivering turnkey HT/LT substations, industrial &amp; commercial wiring, CEIG approvals, and rooftop solar EPC across Karnataka.
