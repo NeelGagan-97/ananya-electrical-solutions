@@ -85,7 +85,7 @@ export const Navbar: React.FC<NavbarProps> = ({
   };
 
   return (
-    <header className="fixed top-0 left-0 w-full z-50 bg-[#FFFFFF]/95 backdrop-blur-md shadow-[0_1px_8px_rgba(0,0,0,0.06)] border-b border-[#E2E8F0]">
+    <header className="fixed top-0 left-0 w-full z-50 bg-[#050B14]/95 backdrop-blur-xl shadow-[0_4px_24px_rgba(0,0,0,0.35)] border-b border-[#1E3A5F]/70">
       <div className="w-full h-20 px-2.5 sm:px-4 lg:px-5 xl:px-3 2xl:px-6 flex items-center justify-between gap-1.5 sm:gap-2 xl:gap-2 2xl:gap-4 max-w-[1920px] mx-auto min-w-0">
         {/* Brand Zone */}
         <div className="flex items-center shrink-0">
@@ -492,7 +492,7 @@ export const Navbar: React.FC<NavbarProps> = ({
 
           <button
             onClick={() => onOpenConsultation()}
-            className="inline-flex items-center justify-center h-9 px-2 sm:px-2.5 xl:px-3 2xl:px-3.5 rounded-lg bg-[#0B192C] hover:bg-[#006398] text-white text-[11.5px] xl:text-[12px] 2xl:text-[12.5px] font-semibold shadow-[0_4px_20px_-2px_rgba(11,25,44,0.12)] hover:shadow-[0_12px_28px_-4px_rgba(2,132,199,0.25)] transition-all cursor-pointer whitespace-nowrap leading-none shrink-0"
+            className="inline-flex items-center justify-center h-9 px-2 sm:px-2.5 xl:px-3 2xl:px-3.5 rounded-lg bg-[#0369A1] hover:bg-[#0284C7] text-white text-[11.5px] xl:text-[12px] 2xl:text-[12.5px] font-semibold shadow-[0_4px_20px_-2px_rgba(11,25,44,0.12)] hover:shadow-[0_12px_28px_-4px_rgba(2,132,199,0.25)] transition-all cursor-pointer whitespace-nowrap leading-none shrink-0"
           >
             <span className="material-symbols-outlined text-[14px] xl:text-[15px] mr-1 leading-none shrink-0">request_quote</span>
             <span className="hidden min-[1680px]:inline leading-none">Get a Consultation / Quote</span>
@@ -505,7 +505,7 @@ export const Navbar: React.FC<NavbarProps> = ({
           {/* Mobile hamburger button */}
           <button
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-            className="xl:hidden w-9 h-9 inline-flex items-center justify-center rounded-lg text-[#0B192C] hover:bg-[#e5eeff] transition-colors shrink-0"
+            className="xl:hidden w-9 h-9 inline-flex items-center justify-center rounded-lg text-white hover:text-[#38BDF8] hover:bg-white/10 transition-colors shrink-0"
             aria-label="Toggle Navigation Menu"
             aria-expanded={mobileMenuOpen}
             aria-controls="mobile-navigation-menu"
