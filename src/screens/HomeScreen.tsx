@@ -810,8 +810,8 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
         </div>
 
         <div className="max-w-7xl mx-auto px-6 lg:px-12 relative z-10 flex flex-col gap-8">
-          <div className="flex flex-col lg:flex-row items-start justify-between gap-8 lg:gap-12">
-            <div className="flex-1 flex flex-col justify-between gap-4 lg:py-1">
+          <div className="flex flex-col lg:flex-row items-start lg:items-center justify-between gap-8 lg:gap-12">
+            <div className="flex-1 flex flex-col justify-center gap-4 lg:py-1">
               <h2 className="text-2xl sm:text-3xl lg:text-[34px] font-bold tracking-tight text-white leading-snug max-w-3xl">
                 Explore Our Interactive 3D Engineering Models
               </h2>
