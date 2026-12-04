@@ -100,7 +100,14 @@ export const AboutScreen: React.FC<AboutScreenProps> = ({ onOpenConsultation }) 
   return (
     <div className="w-full flex flex-col bg-[#F8FAFC]">
       {/* Header Banner */}
-      <section className="w-full bg-[#0B192C] text-white py-14 lg:py-16 px-6 lg:px-12 border-b border-slate-800">
+      <section
+        className="w-full text-white py-14 lg:py-16 px-6 lg:px-12 border-b border-slate-800 bg-cover bg-center"
+        style={{
+          backgroundImage: "linear-gradient(rgba(11, 25, 44, 0.86), rgba(11, 25, 44, 0.92)), url('/assets/transformer.jpg')",
+          backgroundSize: 'cover',
+          backgroundPosition: 'center',
+        }}
+      >
         <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
           <div className="lg:col-span-8 flex flex-col gap-4">
             <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#FEF3C7]/15 text-[#F59E0B] text-[12px] font-semibold w-fit border border-[#F59E0B]/30 leading-none">
