@@ -598,3 +598,65 @@
     transform: none !important;
   }
 }
+
+
+/* Connected electric arc: the current visibly travels across each item
+   as the pointer moves from one navigation button to the next. */
+@keyframes navElectricArcTravel {
+  0% {
+    transform: scaleX(0);
+    transform-origin: left center;
+    opacity: 0;
+    filter: drop-shadow(0 0 2px #38bdf8);
+  }
+  20% { opacity: 1; }
+  65% {
+    transform: scaleX(1);
+    transform-origin: left center;
+    opacity: 1;
+    filter: drop-shadow(0 0 7px #38bdf8) drop-shadow(0 0 11px rgba(245,158,11,.65));
+  }
+  100% {
+    transform: scaleX(0);
+    transform-origin: right center;
+    opacity: 0;
+  }
+}
+
+@keyframes navElectricSpark {
+  0% { opacity: 0; transform: translateX(-5px) scale(.5); }
+  25% { opacity: 1; transform: translateX(0) scale(1.15); }
+  75% { opacity: .9; transform: translateX(5px) scale(.85); }
+  100% { opacity: 0; transform: translateX(9px) scale(.4); }
+}
+
+.nav-electric-scope :is(button, a)::after {
+  content: "";
+  position: absolute;
+  left: 10%;
+  right: 10%;
+  bottom: 1px;
+  height: 2px;
+  border-radius: 999px;
+  pointer-events: none;
+  opacity: 0;
+  transform: scaleX(0);
+  background: linear-gradient(90deg, #38bdf8 0%, #e0f2fe 38%, #fbbf24 68%, #38bdf8 100%);
+  box-shadow: 0 0 5px #38bdf8, 0 0 12px rgba(56,189,248,.85), 0 0 18px rgba(245,158,11,.35);
+}
+
+.nav-electric-scope :is(button, a):hover::after,
+.nav-electric-scope :is(button, a):focus-visible::after {
+  animation: navElectricArcTravel 680ms ease-out both;
+}
+
+.nav-electric-scope :is(button, a):hover {
+  box-shadow:
+    0 0 0 1px rgba(56,189,248,.22),
+    0 0 12px rgba(56,189,248,.2),
+    0 0 22px rgba(245,158,11,.10);
+}
+
+.nav-electric-scope :is(button, a):hover .material-symbols-outlined {
+  animation: navElectricSpark 520ms ease-out;
+}
