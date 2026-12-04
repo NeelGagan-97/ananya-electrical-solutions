@@ -405,8 +405,8 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
 
         <div className="relative z-10 max-w-7xl mx-auto px-6 lg:px-12 flex flex-col gap-12">
           {/* Main Hero Split Content */}
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-8 xl:gap-10 items-start">
-            <div className="lg:col-span-7 flex flex-col gap-6">
+          <div className="grid grid-cols-1 xl:grid-cols-12 gap-8 xl:gap-10 items-start">
+            <div className="xl:col-span-7 flex flex-col gap-6">
               <div className="flex flex-col gap-3">
                 <h1 className="w-max max-w-none overflow-visible text-[clamp(1.8rem,2.8vw,2.9rem)] leading-[1.12] tracking-[-0.035em] whitespace-nowrap font-extrabold drop-shadow-md bg-[linear-gradient(90deg,#EA580C_0%,#F97316_20%,#F59E0B_40%,#FACC15_60%,#F59E0B_80%,#EA580C_100%)] bg-[length:200%_auto] animate-brand-shimmer bg-clip-text text-transparent">
                   Ananya Electrical Solutions
@@ -523,8 +523,8 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
             </div>
 
             {/* Hero Visual Showcase: Video + Telemetry */}
-            <div className="lg:col-span-5 flex flex-col items-center lg:items-start justify-start gap-3.5 lg:gap-4 lg:-mt-16 xl:-mt-20 lg:translate-x-[3.5cm]">
-              <div className="w-full flex flex-col items-center lg:items-start justify-start -mt-6 lg:-mt-10 xl:-mt-12 bg-transparent relative group/videobox">
+            <div className="xl:col-span-5 flex flex-col items-center xl:items-start justify-start gap-3.5 xl:gap-4 xl:-mt-20">
+              <div className="w-full flex flex-col items-center xl:items-start justify-start -mt-6 xl:-mt-12 bg-transparent relative group/videobox">
 
                 {shouldPlayVideo && !videoPlaybackError ? (
                   <video
@@ -547,7 +547,7 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
                       }
                     }}
                     style={{ aspectRatio: '1.5 / 1.5' }}
-                    className="w-full max-w-[340px] sm:max-w-[400px] lg:max-w-[450px] xl:max-w-[480px] aspect-[1.5/1.5] object-cover object-center bg-transparent [clip-path:inset(0_0_31%_0)] brightness-90 drop-shadow-[0_0_14px_rgba(56,189,248,0.42)] mix-blend-screen"
+                    className="w-full max-w-[340px] sm:max-w-[400px] xl:max-w-[450px] xl:max-w-[480px] aspect-[1.5/1.5] object-cover object-center bg-transparent [clip-path:inset(0_0_31%_0)] brightness-90 drop-shadow-[0_0_14px_rgba(56,189,248,0.42)] mix-blend-screen"
                   >
                     {isClientMobile ? (
                       <>
@@ -591,7 +591,7 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
                 )}
                 </div>
                 {/* Status Below Video Aligned Directly to Centre of Div 2 and 3 */}
-              <div className="w-full lg:max-w-[560px] mx-auto flex items-center justify-center pt-1 lg:pt-2">
+              <div className="w-full xl:max-w-[560px] mx-auto flex items-center justify-center pt-1 xl:pt-2">
                 <div className="inline-flex flex-wrap items-center justify-center gap-4 sm:gap-5 text-center px-4 py-1.5 rounded-full bg-[#0B192C]/85 backdrop-blur-md border border-white/15 shadow-lg mx-auto">
                   <span className="inline-flex items-center gap-1.5 text-[13px] sm:text-[14px] font-bold text-white tracking-wider uppercase leading-none">
                     <span className="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-pulse shrink-0"></span>
@@ -613,7 +613,7 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
               </div>
 
               {/* Verified Engineering Scope Cards */}
-              <div className="grid grid-cols-2 gap-3 w-full lg:max-w-[560px] mx-auto items-stretch pt-1 lg:pt-1.5">
+              <div className="grid grid-cols-2 gap-3 w-full xl:max-w-[560px] mx-auto items-stretch pt-1 xl:pt-1.5">
                 <div className="p-3.5 sm:p-4 rounded-xl bg-[#0B192C]/80 backdrop-blur-md text-white flex flex-col justify-between gap-1 border border-white/15 shadow-xl h-full transition-all">
                   <div className="flex items-center justify-between gap-2">
                     <span className="text-[11px] text-slate-300 uppercase tracking-wider font-semibold">LT Panels &amp; Solar</span>
