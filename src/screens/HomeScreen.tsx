@@ -866,7 +866,7 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
                 spec: 'ONAN Step-Down & Outdoor Switchyard',
                 image: ASSETS.pillarHighVoltage,
                 badge: 'Substation Equipment',
-                tab: 'electrical' as NavigationTab,
+                tab: 'services' as NavigationTab,
                 sectionId: undefined as string | undefined
               },
               {
@@ -882,16 +882,16 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
                 spec: 'FRLS Wiring, Smart Switches & Earth Pit',
                 image: ASSETS.project3,
                 badge: 'Residential Equipment',
-                tab: 'home' as NavigationTab,
-                sectionId: 'home-wiring'
+                tab: 'services' as NavigationTab,
+                sectionId: undefined as string | undefined
               },
               {
                 title: 'Township DTC & Feeder Pillars',
                 spec: '11kV Pole-Mounted DTC & UG XLPE Cables',
                 image: ASSETS.transmissionBg,
                 badge: 'Layout Infrastructure',
-                tab: 'home' as NavigationTab,
-                sectionId: 'layout-electrification'
+                tab: 'services' as NavigationTab,
+                sectionId: undefined as string | undefined
               }
             ].map((item, idx) => (
               <div
