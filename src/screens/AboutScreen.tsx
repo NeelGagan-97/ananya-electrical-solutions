@@ -114,11 +114,11 @@ export const AboutScreen: React.FC<AboutScreenProps> = ({ onOpenConsultation }) 
               <span className="material-symbols-outlined text-[16px] leading-none">verified_user</span>
               <span>Headquartered at Sahakarnagar, Bengaluru • Serving All 31 Districts</span>
             </div>
-            <h1 className="font-display-xl text-white font-extrabold tracking-tight">
-              Ananya Electrical Solutions - Class 1 Electrical Contractor in Bengaluru
+            <h1 className="font-display-xl text-[#F5F7FA] font-extrabold tracking-tight drop-shadow-[0_2px_8px_rgba(0,0,0,0.55)]">
+              Ananya Electrical Solutions <span className="text-[#35C6F4]">- Class 1 Electrical Contractor</span> in Bengaluru
             </h1>
-            <p className="font-body-lg text-slate-300 max-w-2xl leading-relaxed">
-              Headquartered at {BUSINESS_NAP.fullAddress}, <strong className="text-white">Ananya Electrical Solutions</strong> is a Government of Karnataka Licensed Super Grade Electrical Contractor delivering turnkey HT/LT substations, industrial &amp; commercial wiring, CEIG approvals, and rooftop solar EPC across Karnataka.
+            <p className="font-body-lg text-[#F5F7FA] max-w-2xl leading-relaxed drop-shadow-[0_1px_5px_rgba(0,0,0,0.8)]">
+              Headquartered at {BUSINESS_NAP.fullAddress}, <strong className="text-[#35C6F4]">Ananya Electrical Solutions</strong> is a Government of Karnataka Licensed Super Grade Electrical Contractor delivering turnkey HT/LT substations, industrial &amp; commercial wiring, CEIG approvals, and rooftop solar EPC across Karnataka.
             </p>
             <div className="flex flex-wrap items-center gap-3 pt-1">
               <button
