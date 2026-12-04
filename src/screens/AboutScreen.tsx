@@ -103,7 +103,7 @@ export const AboutScreen: React.FC<AboutScreenProps> = ({ onOpenConsultation }) 
       <section
         className="w-full text-white py-14 lg:py-16 px-6 lg:px-12 border-b border-slate-800 bg-cover bg-center"
         style={{
-          backgroundImage: "linear-gradient(rgba(11, 25, 44, 0.86), rgba(11, 25, 44, 0.92)), url('/assets/transformer.jpg')",
+          backgroundImage: "linear-gradient(rgba(11, 25, 44, 0.48), rgba(11, 25, 44, 0.62)), url('/assets/transformer.jpg')",
           backgroundSize: 'cover',
           backgroundPosition: 'center',
         }}
