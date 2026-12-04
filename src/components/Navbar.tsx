@@ -478,27 +478,14 @@ export const Navbar: React.FC<NavbarProps> = ({
           })}
         </nav>
 
-        {/* Right CTA & Direct Call & Mobile Toggle */}
+        {/* Right CTA & Mobile Toggle */}
         <div className="nav-electric-scope flex items-center gap-1 sm:gap-1.5 xl:gap-2 shrink-0">
-          <a
-            href="tel:+919632025123"
-            onClick={() => trackConversionEvent('phone_click', '+91 9632025123', 'Navbar Header Call')}
-            className="hidden lg:inline-flex items-center gap-1 xl:gap-1.5 h-9 px-2 xl:px-2.5 rounded-lg bg-amber-50/80 hover:bg-amber-100/90 border border-amber-200/80 text-[#0B192C] hover:text-[#0284C7] text-[11px] xl:text-[11.5px] 2xl:text-[12px] font-bold tracking-wide transition-all group cursor-pointer shadow-xs leading-none shrink-0"
-            title={`Call +91 9632025123 or 24/7 Hotline ${BUSINESS_NAP.secondaryPhone}`}
-          >
-            <span className="material-symbols-outlined text-[14px] xl:text-[15px] text-[#D97706] group-hover:scale-110 transition-transform leading-none shrink-0">phone_in_talk</span>
-            <span className="leading-none whitespace-nowrap">+91 9632025123</span>
-          </a>
-
           <button
             onClick={() => onOpenConsultation()}
-            className="inline-flex items-center justify-center h-9 px-2 sm:px-2.5 xl:px-3 2xl:px-3.5 rounded-lg bg-[#0369A1] hover:bg-[#0284C7] text-white text-[11.5px] xl:text-[12px] 2xl:text-[12.5px] font-semibold shadow-[0_4px_20px_-2px_rgba(11,25,44,0.12)] hover:shadow-[0_12px_28px_-4px_rgba(2,132,199,0.25)] transition-all cursor-pointer whitespace-nowrap leading-none shrink-0"
+            className="inline-flex items-center justify-center h-9 px-2.5 sm:px-3 xl:px-3.5 rounded-lg bg-[#0369A1] hover:bg-[#0284C7] text-white text-[11.5px] xl:text-[12px] 2xl:text-[12.5px] font-semibold shadow-[0_4px_20px_-2px_rgba(11,25,44,0.12)] hover:shadow-[0_12px_28px_-4px_rgba(2,132,199,0.25)] transition-all cursor-pointer whitespace-nowrap leading-none shrink-0"
           >
             <span className="material-symbols-outlined text-[14px] xl:text-[15px] mr-1 leading-none shrink-0">request_quote</span>
-            <span className="hidden min-[1680px]:inline leading-none">Get a Consultation / Quote</span>
-            <span className="hidden xl:inline min-[1680px]:hidden leading-none">Get Quote</span>
-            <span className="hidden sm:inline xl:hidden leading-none">Get Quote</span>
-            <span className="sm:hidden leading-none">Quote</span>
+            <span className="leading-none">Get Consultation/Quote</span>
           </button>
 
 
