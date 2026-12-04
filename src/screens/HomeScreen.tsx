@@ -589,63 +589,7 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
                     />
                   </div>
                 )}
-                {/* Custom Styled Brand Logo Lockup Synchronized with Video Reveal */}
-                <div
-                  className={`w-full max-w-[340px] sm:max-w-[400px] lg:max-w-[450px] xl:max-w-[480px] flex flex-col items-center justify-center text-center -mt-24 sm:-mt-28 lg:-mt-30 xl:-mt-32 pb-2 select-none transition-all duration-500 ease-out will-change-transform ${
-                    logoAnimPhase === 'charging'
-                      ? 'opacity-0 translate-y-3 scale-90 blur-[5px]'
-                      : 'opacity-100 translate-y-0 scale-100 blur-0'
-                  }`}
-                >
-                  <span
-                    className={`font-['Cinzel',serif] text-[30px] sm:text-[36px] lg:text-[40px] font-black uppercase leading-none bg-[linear-gradient(90deg,#DC2626_0%,#FF3B30_18%,#FF6B00_36%,#FFA800_52%,#FFD60A_64%,#FF5500_82%,#DC2626_100%)] bg-clip-text text-transparent tracking-[0.22em] transition-transform duration-500 will-change-transform ${
-                      logoAnimPhase === 'charging'
-                        ? 'scale-95'
-                        : logoAnimPhase === 'surge'
-                        ? 'scale-[1.04] animate-brand-surge'
-                        : 'scale-100 animate-brand-shimmer'
-                    } [filter:brightness(1.14)_saturate(0.86)_drop-shadow(1.2px_0_0_#000)_drop-shadow(-1.2px_0_0_#000)_drop-shadow(0_1.2px_0_#000)_drop-shadow(0_-1.2px_0_#000)_drop-shadow(0_2px_6px_rgba(0,0,0,0.9))]!`}
-                  >
-                    ANANYA
-                  </span>
-                  <div
-                    className={`flex items-center justify-center gap-2 mt-1.5 w-full transition-all duration-500 ${
-                      logoAnimPhase === 'energized'
-                        ? 'opacity-100 translate-y-0 scale-100'
-                        : logoAnimPhase === 'surge'
-                        ? 'opacity-70 translate-y-1 scale-95'
-                        : 'opacity-0 translate-y-2 scale-90'
-                    }`}
-                  >
-                    <span
-                      className={`h-[1.5px] bg-gradient-to-r from-transparent via-[#F97316] to-[#EF4444] rounded-full transition-all duration-500 ${
-                        logoAnimPhase === 'energized' ? 'w-7 opacity-100' : 'w-1 opacity-0'
-                      }`}
-                    />
-                    <span className="font-['Montserrat','Montserrat_Fallback',sans-serif] text-[11px] sm:text-[12.5px] lg:text-[13.5px] font-extrabold uppercase tracking-[0.28em] bg-[linear-gradient(90deg,#EF4444_0%,#FF5500_24%,#FF8C00_46%,#FFD60A_66%,#FF3B30_86%,#DC2626_100%)] bg-clip-text text-transparent animate-sub-pulse [filter:brightness(1.14)_saturate(0.86)_drop-shadow(0.9px_0_0_#000)_drop-shadow(-0.9px_0_0_#000)_drop-shadow(0_0.9px_0_#000)_drop-shadow(0_-0.9px_0_#000)_drop-shadow(0_1.5px_4px_rgba(0,0,0,0.9))]! whitespace-nowrap">
-                      ELECTRICAL SOLUTIONS
-                    </span>
-                    <span
-                      className={`h-[1.5px] bg-gradient-to-l from-transparent via-[#F97316] to-[#38BDF8] rounded-full transition-all duration-500 ${
-                        logoAnimPhase === 'energized' ? 'w-7 opacity-100' : 'w-1 opacity-0'
-                      }`}
-                    />
-                  </div>
-                  <span
-                    className={`mt-1.5 font-['Montserrat','Montserrat_Fallback',sans-serif] text-[10.5px] sm:text-[12px] lg:text-[13px] font-bold italic tracking-[0.16em] bg-[linear-gradient(90deg,#EF4444_0%,#FF5500_24%,#FF8C00_46%,#FFD60A_66%,#FF3B30_86%,#DC2626_100%)] bg-clip-text text-transparent transition-all duration-500 ${
-                      logoAnimPhase === 'charging'
-                        ? 'opacity-0 translate-y-2 scale-90'
-                        : logoAnimPhase === 'surge'
-                        ? 'opacity-85 translate-y-0.5 scale-[1.03] animate-brand-surge'
-                        : 'opacity-100 translate-y-0 scale-100 animate-brand-shimmer animate-sub-pulse'
-                    } [filter:brightness(1.14)_saturate(0.86)_drop-shadow(0.9px_0_0_#000)_drop-shadow(-0.9px_0_0_#000)_drop-shadow(0_0.9px_0_#000)_drop-shadow(0_-0.9px_0_#000)_drop-shadow(0_1.5px_4px_rgba(0,0,0,0.9))]!`}
-                  >
-                    &ldquo;Powering Brighter Tomorrow&rdquo;
-                  </span>
-                </div>
-              </div>
-
-              {/* Status Below Video Aligned Directly to Centre of Div 2 and 3 */}
+                {/* Status Below Video Aligned Directly to Centre of Div 2 and 3 */}
               <div className="w-full lg:max-w-[560px] mx-auto flex items-center justify-center pt-1 lg:pt-2">
                 <div className="inline-flex flex-wrap items-center justify-center gap-4 sm:gap-5 text-center px-4 py-1.5 rounded-full bg-[#0B192C]/85 backdrop-blur-md border border-white/15 shadow-lg mx-auto">
                   <span className="inline-flex items-center gap-1.5 text-[13px] sm:text-[14px] font-bold text-white tracking-wider uppercase leading-none">
