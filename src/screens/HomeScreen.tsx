@@ -408,7 +408,7 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-8 xl:gap-10 items-start">
             <div className="lg:col-span-7 flex flex-col gap-6">
               <div className="flex flex-col gap-3">
-                <h1 className="font-display-xl tracking-tight font-extrabold drop-shadow-md bg-[linear-gradient(90deg,#EA580C_0%,#F97316_20%,#F59E0B_40%,#FACC15_60%,#F59E0B_80%,#EA580C_100%)] bg-[length:200%_auto] animate-brand-shimmer bg-clip-text text-transparent [text-wrap:balance]">
+                <h1 className="text-[clamp(2rem,3.2vw,3.25rem)] leading-[1.08] tracking-[-0.045em] whitespace-nowrap font-extrabold drop-shadow-md bg-[linear-gradient(90deg,#EA580C_0%,#F97316_20%,#F59E0B_40%,#FACC15_60%,#F59E0B_80%,#EA580C_100%)] bg-[length:200%_auto] animate-brand-shimmer bg-clip-text text-transparent">
                   Ananya Electrical Solutions
                 </h1>
                 <p className="text-lg sm:text-xl lg:text-2xl font-bold text-amber-200/95 tracking-tight drop-shadow-sm [text-wrap:balance]">
