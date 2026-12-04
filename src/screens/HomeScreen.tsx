@@ -813,7 +813,7 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
           <div className="flex flex-col lg:flex-row items-start justify-between gap-8 lg:gap-12">
             <div className="flex-1 flex flex-col justify-between gap-4 lg:py-1">
               <h2 className="text-2xl sm:text-3xl lg:text-[34px] font-bold tracking-tight text-white leading-snug max-w-3xl">
-                Explore Our Interactive 3D Engineering Models: Residential Electrical Model, Smart Home Automation, Township &amp; Layout Electrification, 66kV Substation, Solar PV Systems.
+                Explore Our Interactive 3D Engineering Models
               </h2>
               <p className="text-slate-200 text-sm sm:text-[15.5px] max-w-3xl leading-relaxed text-left sm:text-justify">
                 Step into our real-time 3D engineering simulations built to visualize complete turnkey electrical execution before site mobilization.
