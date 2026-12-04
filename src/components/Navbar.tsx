@@ -120,7 +120,7 @@ export const Navbar: React.FC<NavbarProps> = ({
         </div>
 
         {/* Desktop Navigation Links */}
-        <nav ref={desktopNavRef} className="hidden xl:flex items-center justify-center gap-0.5 xl:gap-1 2xl:gap-1.5 shrink-0">
+        <nav ref={desktopNavRef} className="nav-electric-scope hidden xl:flex items-center justify-center gap-0.5 xl:gap-1 2xl:gap-1.5 shrink-0">
           {/* 3D Model Dropdown */}
           <div className="relative">
             <button
@@ -479,7 +479,7 @@ export const Navbar: React.FC<NavbarProps> = ({
         </nav>
 
         {/* Right CTA & Direct Call & Mobile Toggle */}
-        <div className="flex items-center gap-1 sm:gap-1.5 xl:gap-2 shrink-0">
+        <div className="nav-electric-scope flex items-center gap-1 sm:gap-1.5 xl:gap-2 shrink-0">
           <a
             href="tel:+919632025123"
             onClick={() => trackConversionEvent('phone_click', '+91 9632025123', 'Navbar Header Call')}
@@ -520,7 +520,7 @@ export const Navbar: React.FC<NavbarProps> = ({
       {/* Mobile Drawer */}
       {mobileMenuOpen && (
         <div id="mobile-navigation-menu" className="xl:hidden bg-white border-b border-[#E2E8F0] px-4 pt-2 pb-6 shadow-lg animate-in fade-in slide-in-from-top-2 duration-200">
-          <nav className="flex flex-col gap-1.5 mb-4">
+          <nav className="nav-electric-scope flex flex-col gap-1.5 mb-4">
             {/* Home Link */}
             <button
               onClick={() => handleNavClick('home')}
