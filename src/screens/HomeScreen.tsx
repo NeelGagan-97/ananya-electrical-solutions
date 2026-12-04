@@ -589,6 +589,7 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
                     />
                   </div>
                 )}
+                </div>
                 {/* Status Below Video Aligned Directly to Centre of Div 2 and 3 */}
               <div className="w-full lg:max-w-[560px] mx-auto flex items-center justify-center pt-1 lg:pt-2">
                 <div className="inline-flex flex-wrap items-center justify-center gap-4 sm:gap-5 text-center px-4 py-1.5 rounded-full bg-[#0B192C]/85 backdrop-blur-md border border-white/15 shadow-lg mx-auto">
