@@ -9,3 +9,5 @@ coverage/
 .aistudio/
 *.bundle
 *.patch
+
+# Keep generated build artifacts out of version control.
