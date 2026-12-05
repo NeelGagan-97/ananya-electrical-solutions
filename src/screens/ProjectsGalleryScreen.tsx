@@ -80,15 +80,6 @@ export const ProjectsGalleryScreen: React.FC<ProjectsGalleryScreenProps> = ({ on
     setEditingProject(null);
   };
 
-  const handleResetPortfolioDefaults = () => {
-    try {
-      localStorage.removeItem(PORTFOLIO_STORAGE_KEY);
-    } catch {
-      // ignore
-    }
-    setProjectsList(PROJECTS);
-  };
-
   const handleImgFallback = (e: React.SyntheticEvent<HTMLImageElement, Event>) => {
     const target = e.currentTarget;
     if (!target.dataset.fallbackApplied) {
@@ -178,22 +169,6 @@ export const ProjectsGalleryScreen: React.FC<ProjectsGalleryScreenProps> = ({ on
 
       {/* Gallery Section */}
       <section className="max-w-7xl mx-auto px-6 lg:px-12 py-16 w-full flex flex-col gap-10">
-        {/* Transparency & Editable Owner Record Notice */}
-        <div className="p-4 rounded-xl bg-[#eff4ff] border border-[#CBD5E1] flex flex-col sm:flex-row sm:items-center justify-between gap-3 text-[12.5px] text-[#0B192C]">
-          <div className="flex items-start sm:items-center gap-2.5">
-            <span className="material-symbols-outlined text-[20px] text-[#0284C7] shrink-0">verified_user</span>
-            <span>
-              <strong>Portfolio Transparency Note:</strong> Each card below presents our genuine engineering scope, compliance standards, and equipment photographs. Specific client names, work-order references, and exact site capacities use clearly labeled editable placeholders so the business owner can update verified client records anytime.
-            </span>
-          </div>
-          <button
-            onClick={handleResetPortfolioDefaults}
-            className="text-[12px] font-semibold text-[#006398] hover:underline shrink-0 cursor-pointer"
-          >
-            Reset Placeholders
-          </button>
-        </div>
-
         {/* Filters */}
         <div className="flex flex-wrap items-center justify-between gap-4">
           <div className="flex items-center gap-1 p-1 bg-white rounded-lg border border-[#CBD5E1]">
