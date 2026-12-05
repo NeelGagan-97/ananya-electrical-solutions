@@ -131,6 +131,25 @@ export const LeftSideSocialDock: React.FC = () => {
         )}
       </div>
 
+      {/* Direct Call Button */}
+      <div className="relative group">
+        <a
+          href="tel:+919632025123"
+          onClick={() => trackConversionEvent('phone_click', displayPhone, 'LeftSideSocialDock')}
+          aria-label={`Call Ananya Electrical Solutions ${displayPhone}`}
+          className="w-12 h-12 rounded-full bg-[#0284C7] hover:bg-[#0369a1] text-white flex items-center justify-center shadow-lg hover:shadow-xl hover:scale-105 transition-all duration-200 cursor-pointer border-2 border-white"
+        >
+          <svg className="w-6 h-6 fill-current" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 011 1V20a1 1 0 01-1 1C10.61 21 3 13.39 3 4a1 1 0 011-1h3.5a1 1 0 011 1c0 1.25.2 2.46.57 3.59a1 1 0 01-.25 1.01l-2.2 2.19z" />
+          </svg>
+        </a>
+        <div className="absolute left-full ml-3 top-1/2 -translate-y-1/2 hidden group-hover:flex items-center pointer-events-none">
+          <div className="bg-[#0B192C] text-white text-[12px] font-semibold px-3 py-1.5 rounded-lg whitespace-nowrap shadow-xl border border-slate-700">
+            Call {displayPhone}
+          </div>
+        </div>
+      </div>
+
       {/* Instagram Button with Tooltip */}
       <div className="relative group">
         <a
