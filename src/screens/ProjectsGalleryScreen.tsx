@@ -187,9 +187,6 @@ export const ProjectsGalleryScreen: React.FC<ProjectsGalleryScreenProps> = ({ on
             ))}
           </div>
 
-          <span className="text-[13px] text-[#44474c] font-medium">
-            Showing <strong className="text-[#0B192C]">{filteredProjects.length}</strong> turnkey engineering &amp; solar execution categories
-          </span>
         </div>
 
         {/* Project Cards Grid */}
@@ -212,9 +209,6 @@ export const ProjectsGalleryScreen: React.FC<ProjectsGalleryScreenProps> = ({ on
                 />
                 <div className="absolute top-4 left-4 px-3 py-1 rounded bg-[#0B192C]/85 text-white text-[11px] font-bold uppercase tracking-wider backdrop-blur-sm">
                   {project.tag}
-                </div>
-                <div className="absolute top-4 right-4 px-2.5 py-1 rounded bg-[#FEF3C7] text-[#2a1700] text-[11px] font-bold">
-                  {project.completionYear}
                 </div>
                 <div className="absolute inset-0 bg-gradient-to-t from-black/65 via-transparent to-transparent"></div>
                 <div className="absolute bottom-3 left-4 right-4 text-white text-[12px] flex items-center justify-between">
