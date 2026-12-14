@@ -471,6 +471,8 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
               <span className="whitespace-nowrap">Net-Metered Solar EPC</span>
             </span>
           </div>
+              </div>
+            </div>
 
             {/* Hero Video Section — independent from voltage showcase */}
             <div className="xl:col-span-5 xl:col-start-8 xl:col-end-13 xl:row-start-1 flex flex-col items-center xl:items-end justify-start xl:-mt-20">
