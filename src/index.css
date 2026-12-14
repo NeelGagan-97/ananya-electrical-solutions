@@ -281,6 +281,32 @@
   }
 }
 
+
+/* Floating news-flash ticker for the services introduction */
+.animate-news-ticker-track {
+  display: flex;
+  width: max-content;
+  min-width: max-content;
+  animation: aesNewsTicker 32s linear infinite;
+  will-change: transform;
+}
+
+.animate-news-ticker:hover .animate-news-ticker-track {
+  animation-play-state: paused;
+}
+
+@keyframes aesNewsTicker {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-news-ticker-track {
+    animation: none;
+    transform: none;
+  }
+}
+
 .animate-services-paragraph {
   font-family: var(--font-brand-sub);
   font-size: clamp(0.82rem, 1.08vw, 1rem);
