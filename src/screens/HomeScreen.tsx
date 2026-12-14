@@ -590,13 +590,13 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
                 </div>
 
                 {/* Verified Engineering Scope Cards */}
-                <div className="grid grid-cols-2 gap-2.5 w-full items-stretch">
-                  <div className="p-3 sm:p-3.5 rounded-xl bg-[#0B192C]/80 backdrop-blur-md text-white flex flex-col justify-between gap-2 border border-white/15 shadow-xl h-full min-w-0">
+                <div className="grid grid-cols-[max-content_max-content] gap-2 w-fit max-w-full items-stretch self-center">
+                  <div className="px-2.5 py-2 sm:px-3 sm:py-2.5 rounded-xl bg-[#0B192C]/80 backdrop-blur-md text-white flex flex-col justify-between gap-2 border border-white/15 shadow-xl h-full min-w-0">
                     <div className="flex items-center justify-between gap-2">
                       <span className="text-[9px] sm:text-[10px] text-slate-300 uppercase tracking-wider font-semibold">LT Panels &amp; Solar</span>
                       <span className="material-symbols-outlined text-[#F59E0B] text-[17px] leading-none shrink-0">wb_sunny</span>
                     </div>
-                    <span className="font-stat-counter text-white text-[clamp(13px,1.35vw,20px)] font-bold whitespace-nowrap leading-tight">230V–11KV</span>
+                    <span className="font-stat-counter text-white text-[clamp(12px,1.05vw,16px)] font-bold whitespace-nowrap leading-tight">230V–11KV</span>
                   </div>
                   <div className="p-3 sm:p-3.5 rounded-xl bg-[#0B192C]/80 backdrop-blur-md text-white flex flex-col justify-between gap-2 border border-white/15 shadow-xl h-full min-w-0">
                     <div className="flex items-center justify-between gap-2">
