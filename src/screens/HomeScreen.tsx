@@ -456,27 +456,11 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
 
               </div>
 
-              {/* Micro Spec Tags */}
-              <div className="flex flex-wrap items-center gap-3 pt-2 text-slate-200 text-[12px] font-medium drop-shadow-sm min-h-[32px]">
-                <span className="inline-flex items-center gap-1.5">
-                  <span className="material-symbols-outlined text-[16px] w-[16px] h-[16px] min-w-[16px] max-w-[16px] overflow-hidden text-[#38BDF8] leading-none shrink-0 inline-flex items-center justify-center">offline_bolt</span>
-                  <span>230V – 400kV Transmission &amp; Distribution</span>
-                </span>
-                <span className="text-slate-400">•</span>
-                <span className="inline-flex items-center gap-1.5">
-                  <span className="material-symbols-outlined text-[16px] w-[16px] h-[16px] min-w-[16px] max-w-[16px] overflow-hidden text-emerald-400 leading-none shrink-0 inline-flex items-center justify-center">gavel</span>
-                  <span>KPTCL &amp; BESCOM Approved</span>
-                </span>
-                <span className="text-slate-400">•</span>
-                <span className="inline-flex items-center gap-1.5">
-                  <span className="material-symbols-outlined text-[16px] w-[16px] h-[16px] min-w-[16px] max-w-[16px] overflow-hidden text-[#F59E0B] leading-none shrink-0 inline-flex items-center justify-center">solar_power</span>
-                  <span>Net-Metered Solar EPC</span>
-                </span>
-              </div>
+
             </div>
 
             {/* Hero Visual Showcase: Video + Telemetry */}
-            <div className="xl:col-span-5 flex flex-col items-center xl:items-start justify-start gap-3.5 xl:gap-4 xl:-mt-20">
+            <div className="xl:col-span-5 flex flex-col items-center xl:items-end justify-start gap-3.5 xl:gap-4 xl:-mt-20 xl:justify-self-end">
               <div className="w-full flex flex-col items-center xl:items-start justify-start -mt-6 xl:-mt-12 bg-transparent relative group/videobox">
 
                 {shouldPlayVideo && !videoPlaybackError ? (
@@ -584,6 +568,40 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
                 </div>
                 
               </div>
+            </div>
+          </div>
+
+          {/* Full-width Engineering Highlights */}
+          <div className="w-full flex flex-nowrap items-center justify-center gap-3 sm:gap-5 overflow-x-auto whitespace-nowrap py-1 text-slate-200 text-[12px] sm:text-[13px] font-semibold drop-shadow-sm">
+            <span className="inline-flex shrink-0 items-center gap-1.5">
+              <span className="material-symbols-outlined text-[16px] text-[#38BDF8] leading-none">offline_bolt</span>
+              <span>230V – 400kV Transmission &amp; Distribution</span>
+            </span>
+            <span className="text-slate-400 shrink-0">•</span>
+            <span className="inline-flex shrink-0 items-center gap-1.5">
+              <span className="material-symbols-outlined text-[16px] text-emerald-400 leading-none">gavel</span>
+              <span>KPTCL &amp; BESCOM Approved</span>
+            </span>
+            <span className="text-slate-400 shrink-0">•</span>
+            <span className="inline-flex shrink-0 items-center gap-1.5">
+              <span className="material-symbols-outlined text-[16px] text-[#F59E0B] leading-none">solar_power</span>
+              <span>Net-Metered Solar EPC</span>
+            </span>
+          </div>
+
+          {/* Service Process Labels — informational only */}
+          <div className="w-full grid grid-cols-2 sm:grid-cols-4 gap-2 rounded-xl border border-white/20 bg-[#0B192C]/75 backdrop-blur-md p-2.5 shadow-lg">
+            <div className="flex items-center justify-center min-h-10 rounded-lg border border-white/10 bg-[#0f1f36]/80 px-3 py-2 text-white text-[12px] sm:text-[13px] font-bold">
+              Designing
+            </div>
+            <div className="flex items-center justify-center min-h-10 rounded-lg border border-white/10 bg-[#0f1f36]/80 px-3 py-2 text-white text-[12px] sm:text-[13px] font-bold">
+              Installation
+            </div>
+            <div className="flex items-center justify-center min-h-10 rounded-lg border border-white/10 bg-[#0f1f36]/80 px-3 py-2 text-white text-[12px] sm:text-[13px] font-bold">
+              Licensing
+            </div>
+            <div className="flex items-center justify-center min-h-10 rounded-lg border border-white/10 bg-[#0f1f36]/80 px-3 py-2 text-white text-[12px] sm:text-[13px] font-bold">
+              Maintenance
             </div>
           </div>
 
