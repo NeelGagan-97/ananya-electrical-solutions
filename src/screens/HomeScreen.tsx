@@ -455,19 +455,19 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
                 </div>
 
               {/* Engineering Highlights Below Primary CTAs */}
-          <div className="w-full min-w-0 flex flex-nowrap items-center justify-between gap-1 overflow-hidden whitespace-nowrap pt-1 text-slate-200 text-[clamp(8px,0.68vw,11px)] font-semibold drop-shadow-sm [&>span]:shrink-0 [&>span]:min-w-0 [&>span:not(.text-slate-400)]:gap-1">
+          <div className="w-full min-w-0 flex flex-nowrap items-center justify-between gap-2 overflow-visible whitespace-nowrap mt-1 pt-3 text-slate-200 text-[clamp(11px,0.9vw,14px)] font-semibold drop-shadow-sm [&>span]:shrink-0 [&>span]:min-w-0 [&>span:not(.text-slate-400)]:gap-1">
             <span className="inline-flex shrink-0 items-center gap-1.5">
-              <span className="material-symbols-outlined text-[16px] text-[#38BDF8] leading-none">offline_bolt</span>
+              <span className="material-symbols-outlined text-[18px] text-[#38BDF8] leading-none">offline_bolt</span>
               <span>230V – 400kV Transmission &amp; Distribution</span>
             </span>
             <span className="text-slate-400 shrink-0">•</span>
             <span className="inline-flex shrink-0 items-center gap-1.5">
-              <span className="material-symbols-outlined text-[16px] text-emerald-400 leading-none">gavel</span>
+              <span className="material-symbols-outlined text-[18px] text-emerald-400 leading-none">gavel</span>
               <span>KPTCL &amp; BESCOM Approved</span>
             </span>
             <span className="text-slate-400 shrink-0">•</span>
             <span className="inline-flex shrink-0 items-center gap-1.5">
-              <span className="material-symbols-outlined text-[16px] text-[#F59E0B] leading-none">solar_power</span>
+              <span className="material-symbols-outlined text-[18px] text-[#F59E0B] leading-none">solar_power</span>
               <span className="whitespace-nowrap">Net-Metered Solar EPC</span>
             </span>
           </div>
@@ -547,7 +547,7 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
             {/* Side-by-side service and voltage showcase row */}
             <div className="xl:col-span-12 xl:col-start-1 xl:row-start-2 grid grid-cols-1 xl:grid-cols-2 gap-4 xl:gap-6 items-stretch mt-2">
               {/* Service Process Labels — informational only */}
-              <div className="w-full grid grid-cols-2 gap-2 rounded-xl border border-white/20 bg-[#0B192C]/75 backdrop-blur-md p-2.5 shadow-lg">
+              <div className="w-full grid grid-cols-2 gap-2">
                 <div className="flex items-center justify-center gap-2 min-h-12 rounded-lg border border-[#0EA5E9] bg-[#0EA5E9] px-2 sm:px-3 py-2 text-white text-[clamp(14px,1.35vw,20px)] font-extrabold shadow-lg shadow-sky-500/20">
                   <span className="material-symbols-outlined text-white text-[22px] leading-none shrink-0">architecture</span>
                   <span>Designing</span>
