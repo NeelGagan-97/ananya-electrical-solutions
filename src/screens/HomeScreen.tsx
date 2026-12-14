@@ -474,17 +474,21 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
 
           {/* Service Process Labels — informational only */}
           <div className="mt-3 w-full grid grid-cols-2 gap-2 rounded-xl border border-white/20 bg-[#0B192C]/75 backdrop-blur-md p-2.5 shadow-lg">
-            <div className="flex items-center justify-center min-h-10 rounded-lg border border-white/10 bg-[#0f1f36]/80 px-3 py-2 text-white text-[12px] sm:text-[13px] font-bold">
-              Designing
+            <div className="flex items-center justify-center gap-2 min-h-10 rounded-lg border border-[#38BDF8]/50 bg-[#0f1f36]/90 px-3 py-2 text-white text-[12px] sm:text-[13px] font-bold shadow-[inset_0_0_18px_rgba(56,189,248,0.08)]">
+              <span className="material-symbols-outlined text-[#38BDF8] text-[19px] leading-none">architecture</span>
+              <span>Designing</span>
             </div>
-            <div className="flex items-center justify-center min-h-10 rounded-lg border border-white/10 bg-[#0f1f36]/80 px-3 py-2 text-white text-[12px] sm:text-[13px] font-bold">
-              Installation
+            <div className="flex items-center justify-center gap-2 min-h-10 rounded-lg border border-[#0EA5E9]/50 bg-[#0f1f36]/90 px-3 py-2 text-white text-[12px] sm:text-[13px] font-bold shadow-[inset_0_0_18px_rgba(14,165,233,0.08)]">
+              <span className="material-symbols-outlined text-[#0EA5E9] text-[19px] leading-none">electrical_services</span>
+              <span>Installation</span>
             </div>
-            <div className="flex items-center justify-center min-h-10 rounded-lg border border-white/10 bg-[#0f1f36]/80 px-3 py-2 text-white text-[12px] sm:text-[13px] font-bold">
-              Licensing
+            <div className="flex items-center justify-center gap-2 min-h-10 rounded-lg border border-[#F59E0B]/50 bg-[#0f1f36]/90 px-3 py-2 text-white text-[12px] sm:text-[13px] font-bold shadow-[inset_0_0_18px_rgba(245,158,11,0.08)]">
+              <span className="material-symbols-outlined text-[#F59E0B] text-[19px] leading-none">fact_check</span>
+              <span>Licensing</span>
             </div>
-            <div className="flex items-center justify-center min-h-10 rounded-lg border border-white/10 bg-[#0f1f36]/80 px-3 py-2 text-white text-[12px] sm:text-[13px] font-bold">
-              Maintenance
+            <div className="flex items-center justify-center gap-2 min-h-10 rounded-lg border border-[#14B8A6]/50 bg-[#0f1f36]/90 px-3 py-2 text-white text-[12px] sm:text-[13px] font-bold shadow-[inset_0_0_18px_rgba(20,184,166,0.08)]">
+              <span className="material-symbols-outlined text-[#14B8A6] text-[19px] leading-none">settings</span>
+              <span>Maintenance</span>
             </div>
           </div>
 
