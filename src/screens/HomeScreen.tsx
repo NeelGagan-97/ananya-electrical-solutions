@@ -594,10 +594,10 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
               <div className="grid grid-cols-2 gap-2.5 w-full xl:max-w-[520px] xl:ml-auto items-stretch pt-1 xl:pt-1">
                 <div className="p-3 sm:p-3.5 rounded-xl bg-[#0B192C]/80 backdrop-blur-md text-white flex flex-col justify-between gap-2 border border-white/15 shadow-xl h-full transition-all min-w-0">
                   <div className="flex items-center justify-between gap-2">
-                    <span className="text-[10px] sm:text-[11px] text-slate-300 uppercase tracking-wider font-semibold">LT Panels &amp; Solar</span>
+                    <span className="text-[9px] sm:text-[10px] text-slate-300 uppercase tracking-wider font-semibold">LT Panels &amp; Solar</span>
                     <span className="material-symbols-outlined text-[#F59E0B] text-[17px] leading-none shrink-0">wb_sunny</span>
                   </div>
-                  <span className="font-stat-counter text-white text-[clamp(16px,1.65vw,24px)] font-bold whitespace-nowrap leading-tight">230V–11KV</span>
+                  <span className="font-stat-counter text-white text-[clamp(13px,1.25vw,19px)] font-bold whitespace-nowrap leading-tight">230V–11KV</span>
                 </div>
                 <div className="p-3 sm:p-3.5 rounded-xl bg-[#0B192C]/80 backdrop-blur-md text-white flex flex-col justify-between gap-2 border border-white/15 shadow-xl h-full transition-all min-w-0">
                   <div className="flex items-center justify-between gap-2">
