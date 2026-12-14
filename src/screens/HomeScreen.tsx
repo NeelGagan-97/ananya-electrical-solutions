@@ -1139,15 +1139,12 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
 
         <div className="relative z-10 max-w-7xl mx-auto px-6 lg:px-12 flex flex-col gap-14">
           <div className="text-center max-w-6xl mx-auto flex flex-col gap-3">
-            <span className="text-[14px] uppercase tracking-wider text-[#006398] font-bold">
-              Turnkey Capabilities &amp; Certified Hardware
-            </span>
             <h2 className="font-headline-lg text-[#0B192C] font-bold">
-              Comprehensive Electrical Services &amp; Equipment
+              Comprehensive Electrical &amp; Solar Services
             </h2>
             <div className="animate-news-ticker relative w-full overflow-hidden flex items-center py-2.5" role="region" aria-label="Company service announcement">
               <div className="min-w-0 flex-1 overflow-hidden">
-                <div className="animate-news-ticker-track items-center text-[13px] sm:text-[14px] font-extrabold">
+                <div className="animate-news-ticker-track items-center text-[16px] sm:text-[18px] lg:text-[20px] font-extrabold">
                   <span className="animate-rgb-ticker-text whitespace-nowrap pr-10">Serving Industrial corridors, IT Parks, Commercial High-rises, Roof Top &amp; Greenfield solar and Pharmaceutical plants across Karnataka with Class-1 turnkey electrical services and type-tested power equipment.</span>
                   <span className="animate-rgb-ticker-text whitespace-nowrap pr-10" aria-hidden="true">Serving Industrial corridors, IT Parks, Commercial High-rises, Roof Top &amp; Greenfield solar and Pharmaceutical plants across Karnataka with Class-1 turnkey electrical services and type-tested power equipment.</span>
                 </div>
