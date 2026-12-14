@@ -1217,22 +1217,13 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
             </div>
 
             <div className="relative z-10 flex flex-col gap-8">
-              <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 border-b border-slate-700/80 pb-6">
-                <div className="flex flex-col gap-2">
-                  <h3 className="text-2xl sm:text-3xl font-bold text-white">
-                    Power Infrastructure. Engineered for Excellence
-                  </h3>
-                  <p className="text-slate-300 text-sm max-w-2xl">
-                    A comprehensive portfolio of quality-assured HT and LT electrical equipment, backed by professional installation, testing, commissioning, manufacturer warranty and statutory approval coordination.
-                  </p>
-                </div>
-                <button
-                  onClick={() => openAesEnquiryModal('boq-quotation')}
-                  className="shrink-0 h-11 px-5 rounded-xl bg-[#0284C7] hover:bg-[#0369a1] text-white text-[13px] font-bold flex items-center gap-2 cursor-pointer shadow-md transition-colors w-fit"
-                >
-                  <span>BOQ Quotation Form</span>
-                  <span className="material-symbols-outlined text-[18px]">open_in_new</span>
-                </button>
+              <div className="flex flex-col items-center justify-center gap-2 border-b border-slate-700/80 pb-6 text-center">
+                <h3 className="text-2xl sm:text-3xl font-bold text-white text-center">
+                  Power Infrastructure Engineered for Excellence
+                </h3>
+                <p className="text-slate-300 text-sm max-w-3xl text-center">
+                  A comprehensive portfolio of quality-assured HT and LT electrical equipment, backed by professional installation, testing, commissioning, manufacturer warranty and statutory approval coordination.
+                </p>
               </div>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5">
