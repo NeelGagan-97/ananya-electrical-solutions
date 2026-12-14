@@ -472,6 +472,22 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
             </span>
           </div>
 
+          {/* Service Process Labels — informational only */}
+          <div className="mt-3 w-full grid grid-cols-2 gap-2 rounded-xl border border-white/20 bg-[#0B192C]/75 backdrop-blur-md p-2.5 shadow-lg">
+            <div className="flex items-center justify-center min-h-10 rounded-lg border border-white/10 bg-[#0f1f36]/80 px-3 py-2 text-white text-[12px] sm:text-[13px] font-bold">
+              Designing
+            </div>
+            <div className="flex items-center justify-center min-h-10 rounded-lg border border-white/10 bg-[#0f1f36]/80 px-3 py-2 text-white text-[12px] sm:text-[13px] font-bold">
+              Installation
+            </div>
+            <div className="flex items-center justify-center min-h-10 rounded-lg border border-white/10 bg-[#0f1f36]/80 px-3 py-2 text-white text-[12px] sm:text-[13px] font-bold">
+              Licensing
+            </div>
+            <div className="flex items-center justify-center min-h-10 rounded-lg border border-white/10 bg-[#0f1f36]/80 px-3 py-2 text-white text-[12px] sm:text-[13px] font-bold">
+              Maintenance
+            </div>
+          </div>
+
               </div>
 
 
@@ -586,22 +602,6 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
                 </div>
                 
               </div>
-            </div>
-          </div>
-
-          {/* Service Process Labels — informational only */}
-          <div className="w-full max-w-7xl mx-auto grid grid-cols-2 sm:grid-cols-4 gap-2 rounded-xl border border-white/20 bg-[#0B192C]/75 backdrop-blur-md p-2.5 shadow-lg">
-            <div className="flex items-center justify-center min-h-10 rounded-lg border border-white/10 bg-[#0f1f36]/80 px-3 py-2 text-white text-[12px] sm:text-[13px] font-bold">
-              Designing
-            </div>
-            <div className="flex items-center justify-center min-h-10 rounded-lg border border-white/10 bg-[#0f1f36]/80 px-3 py-2 text-white text-[12px] sm:text-[13px] font-bold">
-              Installation
-            </div>
-            <div className="flex items-center justify-center min-h-10 rounded-lg border border-white/10 bg-[#0f1f36]/80 px-3 py-2 text-white text-[12px] sm:text-[13px] font-bold">
-              Licensing
-            </div>
-            <div className="flex items-center justify-center min-h-10 rounded-lg border border-white/10 bg-[#0f1f36]/80 px-3 py-2 text-white text-[12px] sm:text-[13px] font-bold">
-              Maintenance
             </div>
           </div>
 
