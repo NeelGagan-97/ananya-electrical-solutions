@@ -421,7 +421,7 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
               </p>
 
               {/* Primary Lead Conversion CTAs: Get a Quote, Call Now, WhatsApp (Reserved height prevents CLS) */}
-              <div className="flex flex-col gap-3 pt-2 max-w-2xl w-full min-w-0 min-h-[312px] sm:min-h-[152px]">
+              <div className="flex flex-col gap-3 pt-2 max-w-2xl w-full min-w-0 min-h-0">
                 <div className="grid grid-cols-1 sm:grid-cols-3 gap-2.5 w-full min-w-0">
                   <button
                     onClick={() => {
@@ -454,70 +454,23 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
                   </a>
                 </div>
 
-                {/* Interactive 3D Engineering Models & Services Bar */}
-                <div className="grid grid-cols-2 sm:grid-cols-3 gap-2 w-full min-w-0">
-                  <button
-                    onClick={() => onSelectTab('services')}
-                    className="inline-flex items-center justify-center h-10 min-h-[40px] max-h-[40px] px-2.5 sm:px-3 rounded-lg bg-[#0f1f36]/90 hover:bg-[#1E293B] text-white text-[12px] font-bold transition-all cursor-pointer border border-white/20 backdrop-blur-md whitespace-nowrap overflow-hidden"
-                  >
-                    <span className="material-symbols-outlined text-[16px] w-[16px] h-[16px] min-w-[16px] max-w-[16px] overflow-hidden mr-1.5 text-[#38bdf8] leading-none shrink-0 inline-flex items-center justify-center">precision_manufacturing</span>
-                    <span>All 12 Services</span>
-                  </button>
-                  <button
-                    onClick={() => onSelectTab('residential-layout-3d')}
-                    className="inline-flex items-center justify-center h-10 min-h-[40px] max-h-[40px] px-2.5 sm:px-3 rounded-lg bg-[#0f1f36]/90 hover:bg-[#1E293B] text-white text-[12px] font-semibold transition-all cursor-pointer border border-[#38bdf8]/35 backdrop-blur-md whitespace-nowrap overflow-hidden"
-                    title="Residential Layout & Infrastructure"
-                  >
-                    <span className="material-symbols-outlined text-[15px] w-[15px] h-[15px] min-w-[15px] max-w-[15px] overflow-hidden mr-1.5 text-[#38bdf8] leading-none shrink-0 inline-flex items-center justify-center">map</span>
-                    <span className="truncate">Residential Layout Infra</span>
-                  </button>
-                  <button
-                    onClick={() => onSelectTab('residential-3d')}
-                    className="inline-flex items-center justify-center h-10 min-h-[40px] max-h-[40px] px-2.5 sm:px-3 rounded-lg bg-[#0f1f36]/90 hover:bg-[#1E293B] text-white text-[12px] font-semibold transition-all cursor-pointer border border-[#34d399]/35 backdrop-blur-md whitespace-nowrap overflow-hidden"
-                  >
-                    <span className="material-symbols-outlined text-[16px] w-[16px] h-[16px] min-w-[16px] max-w-[16px] overflow-hidden mr-1.5 text-[#34d399] leading-none shrink-0 inline-flex items-center justify-center">home</span>
-                    <span>Residential 2BHK</span>
-                  </button>
-                  <button
-                    onClick={() => onSelectTab('twin-3d')}
-                    className="inline-flex items-center justify-center h-10 min-h-[40px] max-h-[40px] px-2.5 sm:px-3 rounded-lg bg-[#0f1f36]/90 hover:bg-[#1E293B] text-white text-[12px] font-semibold transition-all cursor-pointer border border-[#fde047]/35 backdrop-blur-md whitespace-nowrap overflow-hidden"
-                  >
-                    <span className="material-symbols-outlined text-[16px] w-[16px] h-[16px] min-w-[16px] max-w-[16px] overflow-hidden mr-1.5 text-[#F59E0B] leading-none shrink-0 inline-flex items-center justify-center">electric_meter</span>
-                    <span>33kV Substation</span>
-                  </button>
-                  <button
-                    onClick={() => onSelectTab('residential-solar-3d')}
-                    className="inline-flex items-center justify-center h-10 min-h-[40px] max-h-[40px] px-2.5 sm:px-3 rounded-lg bg-[#0f1f36]/90 hover:bg-[#1E293B] text-white text-[12px] font-semibold transition-all cursor-pointer border border-amber-400/40 backdrop-blur-md whitespace-nowrap overflow-hidden"
-                    title="Residential Solar Installation"
-                  >
-                    <span className="material-symbols-outlined text-[16px] w-[16px] h-[16px] min-w-[16px] max-w-[16px] overflow-hidden mr-1.5 text-amber-400 leading-none shrink-0 inline-flex items-center justify-center">solar_power</span>
-                    <span>Residential Solar EPC</span>
-                  </button>
-                  <button
-                    onClick={() => onSelectTab('smart-home-3d')}
-                    className="inline-flex items-center justify-center h-10 min-h-[40px] max-h-[40px] px-2.5 sm:px-3 rounded-lg bg-[#0f1f36]/90 hover:bg-[#1E293B] text-white text-[12px] font-semibold transition-all cursor-pointer border border-teal-400/35 backdrop-blur-md whitespace-nowrap overflow-hidden"
-                  >
-                    <span className="material-symbols-outlined text-[16px] w-[16px] h-[16px] min-w-[16px] max-w-[16px] overflow-hidden mr-1.5 text-teal-400 leading-none shrink-0 inline-flex items-center justify-center">smart_toy</span>
-                    <span>Smart Home Automation</span>
-                  </button>
-                </div>
               </div>
 
               {/* Micro Spec Tags */}
               <div className="flex flex-wrap items-center gap-3 pt-2 text-slate-200 text-[12px] font-medium drop-shadow-sm min-h-[32px]">
                 <span className="inline-flex items-center gap-1.5">
                   <span className="material-symbols-outlined text-[16px] w-[16px] h-[16px] min-w-[16px] max-w-[16px] overflow-hidden text-[#38BDF8] leading-none shrink-0 inline-flex items-center justify-center">offline_bolt</span>
-                  <span>11kV – 110kV Transmission</span>
-                </span>
-                <span className="text-slate-400">•</span>
-                <span className="inline-flex items-center gap-1.5">
-                  <span className="material-symbols-outlined text-[16px] w-[16px] h-[16px] min-w-[16px] max-w-[16px] overflow-hidden text-[#F59E0B] leading-none shrink-0 inline-flex items-center justify-center">solar_power</span>
-                  <span>Net-Metered Solar EPC</span>
+                  <span>230V – 400kV Transmission &amp; Distribution</span>
                 </span>
                 <span className="text-slate-400">•</span>
                 <span className="inline-flex items-center gap-1.5">
                   <span className="material-symbols-outlined text-[16px] w-[16px] h-[16px] min-w-[16px] max-w-[16px] overflow-hidden text-emerald-400 leading-none shrink-0 inline-flex items-center justify-center">gavel</span>
                   <span>KPTCL &amp; BESCOM Approved</span>
+                </span>
+                <span className="text-slate-400">•</span>
+                <span className="inline-flex items-center gap-1.5">
+                  <span className="material-symbols-outlined text-[16px] w-[16px] h-[16px] min-w-[16px] max-w-[16px] overflow-hidden text-[#F59E0B] leading-none shrink-0 inline-flex items-center justify-center">solar_power</span>
+                  <span>Net-Metered Solar EPC</span>
                 </span>
               </div>
             </div>
