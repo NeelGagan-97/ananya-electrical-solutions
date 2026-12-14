@@ -454,6 +454,24 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
                   </a>
                 </div>
 
+              {/* Engineering Highlights Below Primary CTAs */}
+          <div className="w-full flex flex-nowrap items-center justify-start gap-2 sm:gap-3 overflow-x-auto whitespace-nowrap pt-1 text-slate-200 text-[11px] sm:text-[12px] font-semibold drop-shadow-sm">
+            <span className="inline-flex shrink-0 items-center gap-1.5">
+              <span className="material-symbols-outlined text-[16px] text-[#38BDF8] leading-none">offline_bolt</span>
+              <span>230V – 400kV Transmission &amp; Distribution</span>
+            </span>
+            <span className="text-slate-400 shrink-0">•</span>
+            <span className="inline-flex shrink-0 items-center gap-1.5">
+              <span className="material-symbols-outlined text-[16px] text-emerald-400 leading-none">gavel</span>
+              <span>KPTCL &amp; BESCOM Approved</span>
+            </span>
+            <span className="text-slate-400 shrink-0">•</span>
+            <span className="inline-flex shrink-0 items-center gap-1.5">
+              <span className="material-symbols-outlined text-[16px] text-[#F59E0B] leading-none">solar_power</span>
+              <span>Net-Metered Solar EPC</span>
+            </span>
+          </div>
+
               </div>
 
 
@@ -569,24 +587,6 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
                 
               </div>
             </div>
-          </div>
-
-          {/* Full-width Engineering Highlights */}
-          <div className="w-full flex flex-nowrap items-center justify-center gap-3 sm:gap-5 overflow-x-auto whitespace-nowrap py-1 text-slate-200 text-[12px] sm:text-[13px] font-semibold drop-shadow-sm">
-            <span className="inline-flex shrink-0 items-center gap-1.5">
-              <span className="material-symbols-outlined text-[16px] text-[#38BDF8] leading-none">offline_bolt</span>
-              <span>230V – 400kV Transmission &amp; Distribution</span>
-            </span>
-            <span className="text-slate-400 shrink-0">•</span>
-            <span className="inline-flex shrink-0 items-center gap-1.5">
-              <span className="material-symbols-outlined text-[16px] text-emerald-400 leading-none">gavel</span>
-              <span>KPTCL &amp; BESCOM Approved</span>
-            </span>
-            <span className="text-slate-400 shrink-0">•</span>
-            <span className="inline-flex shrink-0 items-center gap-1.5">
-              <span className="material-symbols-outlined text-[16px] text-[#F59E0B] leading-none">solar_power</span>
-              <span>Net-Metered Solar EPC</span>
-            </span>
           </div>
 
           {/* Service Process Labels — informational only */}
