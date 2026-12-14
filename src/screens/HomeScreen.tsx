@@ -472,31 +472,6 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
             </span>
           </div>
 
-          {/* Service Process Labels — informational only */}
-          <div className="mt-3 w-full grid grid-cols-2 gap-2 rounded-xl border border-white/20 bg-[#0B192C]/75 backdrop-blur-md p-2.5 shadow-lg">
-            <div className="flex items-center justify-center gap-2 min-h-10 rounded-lg border border-[#0EA5E9] bg-[#0EA5E9] px-3 py-2 text-white text-[20px] font-extrabold shadow-lg shadow-sky-500/20">
-              <span className="material-symbols-outlined text-white text-[22px] leading-none">architecture</span>
-              <span>Designing</span>
-            </div>
-            <div className="flex items-center justify-center gap-2 min-h-10 rounded-lg border border-[#8B5CF6] bg-[#8B5CF6] px-3 py-2 text-white text-[20px] font-extrabold shadow-lg shadow-violet-500/20">
-              <span className="material-symbols-outlined text-white text-[22px] leading-none">electrical_services</span>
-              <span>Installation</span>
-            </div>
-            <div className="flex items-center justify-center gap-2 min-h-10 rounded-lg border border-[#10B981] bg-[#10B981] px-3 py-2 text-white text-[20px] font-extrabold shadow-lg shadow-emerald-500/20">
-              <span className="material-symbols-outlined text-white text-[22px] leading-none">fact_check</span>
-              <span>Licensing</span>
-            </div>
-            <div className="flex items-center justify-center gap-2 min-h-10 rounded-lg border border-[#F97316] bg-[#F97316] px-3 py-2 text-white text-[20px] font-extrabold shadow-lg shadow-orange-500/20">
-              <span className="material-symbols-outlined text-white text-[22px] leading-none">settings</span>
-              <span>Maintenance</span>
-            </div>
-          </div>
-
-              </div>
-
-
-            </div>
-
             {/* Hero Video Section — independent from voltage showcase */}
             <div className="xl:col-span-5 xl:col-start-8 xl:col-end-13 xl:row-start-1 flex flex-col items-center xl:items-end justify-start xl:-mt-20">
               <div className="w-full flex flex-col items-center xl:items-start justify-start -mt-6 xl:-mt-12 bg-transparent relative group/videobox">
@@ -567,44 +542,67 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
                 </div>
             </div>
 
-            {/* Voltage Showcase Section — independent from hero video */}
-            <div className="xl:col-span-5 xl:col-start-8 xl:col-end-13 xl:row-start-2 flex flex-col items-center xl:items-end justify-start gap-3.5 xl:gap-4">
-              <div className="w-full xl:max-w-[560px] xl:ml-auto flex items-center justify-center xl:justify-end pt-1 xl:pt-2">
-                <div className="inline-flex flex-wrap items-center justify-center gap-4 sm:gap-5 text-center px-4 py-1.5 rounded-full bg-[#0B192C]/85 backdrop-blur-md border border-white/15 shadow-lg mx-auto">
-                  <span className="inline-flex items-center gap-1.5 text-[13px] sm:text-[14px] font-bold text-white tracking-wider uppercase leading-none">
-                    <span className="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-pulse shrink-0"></span>
-                    <span>BESCOM</span>
-                  </span>
-                  <span className="inline-flex items-center gap-1.5 text-[13px] sm:text-[14px] font-bold text-white tracking-wider uppercase leading-none">
-                    <span className="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-pulse shrink-0"></span>
-                    <span>CEIG</span>
-                  </span>
-                  <span className="inline-flex items-center gap-1.5 text-[13px] sm:text-[14px] font-bold text-white tracking-wider uppercase leading-none">
-                    <span className="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-pulse shrink-0"></span>
-                    <span>HT/LT</span>
-                  </span>
-                  <span className="inline-flex items-center gap-1.5 text-[13px] sm:text-[14px] font-bold text-white tracking-wider uppercase leading-none">
-                    <span className="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-pulse shrink-0"></span>
-                    <span>SOLAR</span>
-                  </span>
+            {/* Side-by-side service and voltage showcase row */}
+            <div className="xl:col-span-12 xl:col-start-1 xl:row-start-2 grid grid-cols-1 xl:grid-cols-2 gap-4 xl:gap-6 items-stretch mt-2">
+              {/* Service Process Labels — informational only */}
+              <div className="w-full grid grid-cols-2 gap-2 rounded-xl border border-white/20 bg-[#0B192C]/75 backdrop-blur-md p-2.5 shadow-lg">
+                <div className="flex items-center justify-center gap-2 min-h-12 rounded-lg border border-[#0EA5E9] bg-[#0EA5E9] px-2 sm:px-3 py-2 text-white text-[clamp(14px,1.35vw,20px)] font-extrabold shadow-lg shadow-sky-500/20">
+                  <span className="material-symbols-outlined text-white text-[22px] leading-none shrink-0">architecture</span>
+                  <span>Designing</span>
+                </div>
+                <div className="flex items-center justify-center gap-2 min-h-12 rounded-lg border border-[#8B5CF6] bg-[#8B5CF6] px-2 sm:px-3 py-2 text-white text-[clamp(14px,1.35vw,20px)] font-extrabold shadow-lg shadow-violet-500/20">
+                  <span className="material-symbols-outlined text-white text-[22px] leading-none shrink-0">electrical_services</span>
+                  <span>Installation</span>
+                </div>
+                <div className="flex items-center justify-center gap-2 min-h-12 rounded-lg border border-[#10B981] bg-[#10B981] px-2 sm:px-3 py-2 text-white text-[clamp(14px,1.35vw,20px)] font-extrabold shadow-lg shadow-emerald-500/20">
+                  <span className="material-symbols-outlined text-white text-[22px] leading-none shrink-0">fact_check</span>
+                  <span>Licensing</span>
+                </div>
+                <div className="flex items-center justify-center gap-2 min-h-12 rounded-lg border border-[#F97316] bg-[#F97316] px-2 sm:px-3 py-2 text-white text-[clamp(14px,1.35vw,20px)] font-extrabold shadow-lg shadow-orange-500/20">
+                  <span className="material-symbols-outlined text-white text-[22px] leading-none shrink-0">settings</span>
+                  <span>Maintenance</span>
                 </div>
               </div>
 
-              {/* Verified Engineering Scope Cards */}
-              <div className="grid grid-cols-2 gap-2.5 w-full xl:max-w-[520px] xl:ml-auto items-stretch pt-1 xl:pt-1">
-                <div className="p-3 sm:p-3.5 rounded-xl bg-[#0B192C]/80 backdrop-blur-md text-white flex flex-col justify-between gap-2 border border-white/15 shadow-xl h-full transition-all min-w-0">
-                  <div className="flex items-center justify-between gap-2">
-                    <span className="text-[9px] sm:text-[10px] text-slate-300 uppercase tracking-wider font-semibold">LT Panels &amp; Solar</span>
-                    <span className="material-symbols-outlined text-[#F59E0B] text-[17px] leading-none shrink-0">wb_sunny</span>
+              {/* Voltage Showcase — aligned beside service tiles */}
+              <div className="w-full flex flex-col items-stretch justify-center gap-3">
+                <div className="w-full flex items-center justify-center">
+                  <div className="inline-flex flex-wrap items-center justify-center gap-3 sm:gap-5 text-center px-4 py-1.5 rounded-full bg-[#0B192C]/85 backdrop-blur-md border border-white/15 shadow-lg">
+                    <span className="inline-flex items-center gap-1.5 text-[12px] sm:text-[13px] font-bold text-white tracking-wider uppercase leading-none">
+                      <span className="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-pulse shrink-0"></span>
+                      <span>BESCOM</span>
+                    </span>
+                    <span className="inline-flex items-center gap-1.5 text-[12px] sm:text-[13px] font-bold text-white tracking-wider uppercase leading-none">
+                      <span className="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-pulse shrink-0"></span>
+                      <span>CEIG</span>
+                    </span>
+                    <span className="inline-flex items-center gap-1.5 text-[12px] sm:text-[13px] font-bold text-white tracking-wider uppercase leading-none">
+                      <span className="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-pulse shrink-0"></span>
+                      <span>HT/LT</span>
+                    </span>
+                    <span className="inline-flex items-center gap-1.5 text-[12px] sm:text-[13px] font-bold text-white tracking-wider uppercase leading-none">
+                      <span className="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-pulse shrink-0"></span>
+                      <span>SOLAR</span>
+                    </span>
                   </div>
-                  <span className="font-stat-counter text-white text-[clamp(13px,1.25vw,19px)] font-bold whitespace-nowrap leading-tight">230V–11KV</span>
                 </div>
-                <div className="p-3 sm:p-3.5 rounded-xl bg-[#0B192C]/80 backdrop-blur-md text-white flex flex-col justify-between gap-2 border border-white/15 shadow-xl h-full transition-all min-w-0">
-                  <div className="flex items-center justify-between gap-2">
-                    <span className="text-[10px] sm:text-[11px] text-slate-300 uppercase tracking-wider font-semibold">HT / EHT Grid Scope</span>
-                    <span className="material-symbols-outlined text-[#38BDF8] text-[17px] leading-none shrink-0">domain</span>
+
+                {/* Verified Engineering Scope Cards */}
+                <div className="grid grid-cols-2 gap-2.5 w-full items-stretch">
+                  <div className="p-3 sm:p-3.5 rounded-xl bg-[#0B192C]/80 backdrop-blur-md text-white flex flex-col justify-between gap-2 border border-white/15 shadow-xl h-full min-w-0">
+                    <div className="flex items-center justify-between gap-2">
+                      <span className="text-[9px] sm:text-[10px] text-slate-300 uppercase tracking-wider font-semibold">LT Panels &amp; Solar</span>
+                      <span className="material-symbols-outlined text-[#F59E0B] text-[17px] leading-none shrink-0">wb_sunny</span>
+                    </div>
+                    <span className="font-stat-counter text-white text-[clamp(13px,1.35vw,20px)] font-bold whitespace-nowrap leading-tight">230V–11KV</span>
                   </div>
-                  <span className="font-stat-counter text-white text-[clamp(16px,1.65vw,24px)] font-bold whitespace-nowrap leading-tight">11KV–400KV</span>
+                  <div className="p-3 sm:p-3.5 rounded-xl bg-[#0B192C]/80 backdrop-blur-md text-white flex flex-col justify-between gap-2 border border-white/15 shadow-xl h-full min-w-0">
+                    <div className="flex items-center justify-between gap-2">
+                      <span className="text-[9px] sm:text-[10px] text-slate-300 uppercase tracking-wider font-semibold">HT / EHT Grid Scope</span>
+                      <span className="material-symbols-outlined text-[#38BDF8] text-[17px] leading-none shrink-0">domain</span>
+                    </div>
+                    <span className="font-stat-counter text-white text-[clamp(13px,1.35vw,20px)] font-bold whitespace-nowrap leading-tight">11KV–400KV</span>
+                  </div>
                 </div>
               </div>
             </div>
