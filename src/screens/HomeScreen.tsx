@@ -403,7 +403,7 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
           </Suspense>
         </div>
 
-        <div className="relative z-10 max-w-7xl mx-auto px-6 lg:px-12 flex flex-col gap-12">
+        <div className="relative z-10 w-full max-w-none mx-auto px-6 lg:pl-[calc((100vw-1280px)/2+3rem)] lg:pr-6 flex flex-col gap-12">
           {/* Main Hero Split Content */}
           <div className="grid grid-cols-1 xl:grid-cols-12 gap-8 xl:gap-10 items-start">
             <div className="xl:col-span-7 flex flex-col gap-6">
@@ -590,7 +590,7 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
           </div>
 
           {/* Service Process Labels — informational only */}
-          <div className="w-full grid grid-cols-2 sm:grid-cols-4 gap-2 rounded-xl border border-white/20 bg-[#0B192C]/75 backdrop-blur-md p-2.5 shadow-lg">
+          <div className="w-full max-w-7xl mx-auto grid grid-cols-2 sm:grid-cols-4 gap-2 rounded-xl border border-white/20 bg-[#0B192C]/75 backdrop-blur-md p-2.5 shadow-lg">
             <div className="flex items-center justify-center min-h-10 rounded-lg border border-white/10 bg-[#0f1f36]/80 px-3 py-2 text-white text-[12px] sm:text-[13px] font-bold">
               Designing
             </div>
@@ -606,7 +606,7 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
           </div>
 
           {/* Trust Badges & Stat Row */}
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-4 pt-6 border-t border-white/15 items-stretch">
+          <div className="w-full max-w-7xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-4 pt-6 border-t border-white/15 items-stretch">
             <div className="flex items-center gap-3 p-3.5 rounded-xl bg-[#0B192C]/75 backdrop-blur-md border border-white/15 shadow-lg h-full">
               <span className="material-symbols-outlined text-[#F59E0B] text-[28px] shrink-0 leading-none">verified_user</span>
               <div className="flex flex-col">
