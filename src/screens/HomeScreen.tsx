@@ -455,7 +455,7 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
                 </div>
 
               {/* Engineering Highlights Below Primary CTAs */}
-          <div className="w-full flex flex-nowrap items-center justify-between gap-1.5 xl:gap-2 overflow-hidden whitespace-nowrap pt-1 text-slate-200 text-[clamp(9px,0.78vw,12px)] font-semibold drop-shadow-sm">
+          <div className="w-full min-w-0 flex flex-nowrap items-center justify-between gap-1 overflow-hidden whitespace-nowrap pt-1 text-slate-200 text-[clamp(8px,0.68vw,11px)] font-semibold drop-shadow-sm [&>span]:shrink-0 [&>span]:min-w-0 [&>span:not(.text-slate-400)]:gap-1">
             <span className="inline-flex shrink-0 items-center gap-1.5">
               <span className="material-symbols-outlined text-[16px] text-[#38BDF8] leading-none">offline_bolt</span>
               <span>230V – 400kV Transmission &amp; Distribution</span>
@@ -468,7 +468,7 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
             <span className="text-slate-400 shrink-0">•</span>
             <span className="inline-flex shrink-0 items-center gap-1.5">
               <span className="material-symbols-outlined text-[16px] text-[#F59E0B] leading-none">solar_power</span>
-              <span>Net-Metered Solar EPC</span>
+              <span className="whitespace-nowrap">Net-Metered Solar EPC</span>
             </span>
           </div>
 
