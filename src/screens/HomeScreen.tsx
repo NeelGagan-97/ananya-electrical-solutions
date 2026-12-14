@@ -1219,15 +1219,11 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
             <div className="relative z-10 flex flex-col gap-8">
               <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 border-b border-slate-700/80 pb-6">
                 <div className="flex flex-col gap-2">
-                  <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#FEF3C7]/15 border border-[#F59E0B]/40 text-[#F59E0B] text-[11px] font-mono uppercase tracking-wider font-bold w-fit">
-                    <span className="material-symbols-outlined text-[15px]">precision_manufacturing</span>
-                    Heavy Electrical Equipment &amp; Switchgear Supply
-                  </div>
                   <h3 className="text-2xl sm:text-3xl font-bold text-white">
-                    Certified Industrial Electrical Equipment Portfolio
+                    Power Infrastructure. Engineered for Excellence
                   </h3>
                   <p className="text-slate-300 text-sm max-w-2xl">
-                    Type-tested high-voltage and low-voltage electrical equipment supplied, erected, tested, and commissioned with full manufacturer warranty and CEIG statutory clearances.
+                    A comprehensive portfolio of quality-assured HT and LT electrical equipment, backed by professional installation, testing, commissioning, manufacturer warranty and statutory approval coordination.
                   </p>
                 </div>
                 <button
