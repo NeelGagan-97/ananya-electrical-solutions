@@ -1203,20 +1203,18 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
                         {service.description}
                       </p>
                     </div>
-                    <div className="flex items-center justify-between pt-2 border-t border-[#E2E8F0]">
-                      <span className="text-[10px] font-mono font-bold text-[#0284C7] bg-[#e5eeff] px-1.5 py-0.5 rounded">
-                        {formId === 'ht-lt-works' ? 'HT/LT Works' : formId === 'safety-audit' ? 'Safety Audit' : formId === 'design-consultancy' ? 'Design & SLD' : formId === 'maintenance-amc' ? 'AMC' : 'Industrial & Commercial'}
-                      </span>
+                    <div className="flex items-center justify-end pt-2 border-t border-[#E2E8F0]">
                       <button
                         type="button"
+                        aria-label={`Open enquiry form for ${service.title}`}
+                        title="Open enquiry form"
                         onClick={(e) => {
                           e.stopPropagation();
                           openAesEnquiryModal(formId);
                         }}
-                        className="px-2.5 py-1 rounded-md bg-[#0284C7]/10 hover:bg-[#0284C7] text-[#0284C7] hover:text-white text-[12px] font-bold flex items-center gap-1 cursor-pointer transition-colors shadow-xs"
+                        className="p-2 rounded-md bg-[#0284C7]/10 hover:bg-[#0284C7] text-[#0284C7] hover:text-white flex items-center justify-center cursor-pointer transition-colors shadow-xs"
                       >
-                        <span>Enquiry Form</span>
-                        <span className="material-symbols-outlined text-[14px]">open_in_new</span>
+                        <span className="material-symbols-outlined text-[18px]">open_in_new</span>
                       </button>
                     </div>
                   </div>
