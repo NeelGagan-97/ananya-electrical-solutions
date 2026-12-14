@@ -497,8 +497,8 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
 
             </div>
 
-            {/* Hero Visual Showcase: Video + Telemetry */}
-            <div className="xl:col-span-5 flex flex-col items-center xl:items-end justify-start gap-3.5 xl:gap-4 xl:-mt-20 xl:justify-self-end xl:col-start-8 xl:col-end-13">
+            {/* Hero Video Section — independent from voltage showcase */}
+            <div className="xl:col-span-5 xl:col-start-8 xl:col-end-13 xl:row-start-1 flex flex-col items-center xl:items-end justify-start xl:-mt-20">
               <div className="w-full flex flex-col items-center xl:items-start justify-start -mt-6 xl:-mt-12 bg-transparent relative group/videobox">
 
                 {shouldPlayVideo && !videoPlaybackError ? (
@@ -565,7 +565,10 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
                   </div>
                 )}
                 </div>
-                {/* Status Below Video Aligned Directly to Centre of Div 2 and 3 */}
+            </div>
+
+            {/* Voltage Showcase Section — independent from hero video */}
+            <div className="xl:col-span-5 xl:col-start-8 xl:col-end-13 xl:row-start-2 flex flex-col items-center xl:items-end justify-start gap-3.5 xl:gap-4">
               <div className="w-full xl:max-w-[560px] xl:ml-auto flex items-center justify-center xl:justify-end pt-1 xl:pt-2">
                 <div className="inline-flex flex-wrap items-center justify-center gap-4 sm:gap-5 text-center px-4 py-1.5 rounded-full bg-[#0B192C]/85 backdrop-blur-md border border-white/15 shadow-lg mx-auto">
                   <span className="inline-flex items-center gap-1.5 text-[13px] sm:text-[14px] font-bold text-white tracking-wider uppercase leading-none">
