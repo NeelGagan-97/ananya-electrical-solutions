@@ -455,7 +455,7 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
                 </div>
 
               {/* Engineering Highlights Below Primary CTAs */}
-          <div className="w-full flex flex-nowrap items-center justify-start gap-2 sm:gap-3 overflow-x-auto whitespace-nowrap pt-1 text-slate-200 text-[11px] sm:text-[12px] font-semibold drop-shadow-sm">
+          <div className="w-full flex flex-nowrap items-center justify-between gap-1.5 xl:gap-2 overflow-hidden whitespace-nowrap pt-1 text-slate-200 text-[clamp(9px,0.78vw,12px)] font-semibold drop-shadow-sm">
             <span className="inline-flex shrink-0 items-center gap-1.5">
               <span className="material-symbols-outlined text-[16px] text-[#38BDF8] leading-none">offline_bolt</span>
               <span>230V – 400kV Transmission &amp; Distribution</span>
