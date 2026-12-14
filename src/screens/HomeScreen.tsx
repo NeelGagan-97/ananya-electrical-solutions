@@ -1199,20 +1199,7 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
                         {service.description}
                       </p>
                     </div>
-                    <div className="flex items-center justify-end pt-2 border-t border-[#E2E8F0]">
-                      <button
-                        type="button"
-                        aria-label={`Open enquiry form for ${service.title}`}
-                        title="Open enquiry form"
-                        onClick={(e) => {
-                          e.stopPropagation();
-                          openAesEnquiryModal(formId);
-                        }}
-                        className="p-2 rounded-md bg-[#0284C7]/10 hover:bg-[#0284C7] text-[#0284C7] hover:text-white flex items-center justify-center cursor-pointer transition-colors shadow-xs"
-                      >
-                        <span className="material-symbols-outlined text-[18px]">open_in_new</span>
-                      </button>
-                    </div>
+
                   </div>
                 </div>
               );
