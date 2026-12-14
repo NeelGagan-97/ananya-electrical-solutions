@@ -1285,7 +1285,7 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
                         </span>
                       </div>
 
-                      <div className="p-3 flex flex-col flex-1 justify-between gap-2">
+                      <div className="p-3 flex flex-col gap-2">
                         <div className="flex flex-col gap-1">
                           <h4 className="text-[13px] font-bold text-white leading-tight group-hover:text-[#5bb8fe] transition-colors line-clamp-1">
                             {item.name}
@@ -1295,20 +1295,18 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
                           </p>
                         </div>
 
-                        <div className="pt-2 border-t border-slate-700/80 flex items-center justify-between">
-                          <span className="text-[10px] font-mono text-[#F59E0B] font-semibold">
-                            {formId === 'ht-lt-works' ? 'HT/LT' : formId === 'solar-rooftop' ? 'Solar Rooftop' : formId === 'safety-audit' ? 'Safety Audit' : 'Industrial & Commercial'}
-                          </span>
+                        <div className="flex justify-end">
                           <button
                             type="button"
+                            aria-label={`Open enquiry form for ${item.name}`}
+                            title="Open enquiry form"
                             onClick={(e) => {
                               e.stopPropagation();
                               openAesEnquiryModal(formId);
                             }}
-                            className="px-2 py-0.5 rounded bg-[#0284C7]/20 hover:bg-[#0284C7] text-[11px] font-bold text-[#38bdf8] hover:text-white flex items-center gap-1 cursor-pointer transition-colors"
+                            className="p-2 rounded bg-[#0284C7]/20 hover:bg-[#0284C7] text-[#38bdf8] hover:text-white flex items-center justify-center cursor-pointer transition-colors"
                           >
-                            <span>Enquiry Form</span>
-                            <span className="material-symbols-outlined text-[13px]">open_in_new</span>
+                            <span className="material-symbols-outlined text-[18px]">open_in_new</span>
                           </button>
                         </div>
                       </div>
