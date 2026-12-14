@@ -295,13 +295,37 @@
   animation-play-state: paused;
 }
 
+.animate-rgb-ticker-text {
+  background-image: linear-gradient(
+    90deg,
+    #FF3B30 0%,
+    #FF8A00 16%,
+    #FFD60A 30%,
+    #30D158 46%,
+    #00C7BE 60%,
+    #0A84FF 76%,
+    #BF5AF2 90%,
+    #FF3B30 100%
+  );
+  background-size: 220% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: aesRgbText 7s linear infinite;
+}
+
+@keyframes aesRgbText {
+  to { background-position: 220% center; }
+}
+
 @keyframes aesNewsTicker {
   from { transform: translateX(0); }
   to { transform: translateX(-50%); }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .animate-news-ticker-track {
+  .animate-news-ticker-track,
+  .animate-rgb-ticker-text {
     animation: none;
     transform: none;
   }
