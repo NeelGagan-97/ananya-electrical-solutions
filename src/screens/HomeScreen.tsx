@@ -1145,15 +1145,11 @@ export const HomeScreen: React.FC<HomeScreenProps> = ({
             <h2 className="font-headline-lg text-[#0B192C] font-bold">
               Comprehensive Electrical Services &amp; Equipment
             </h2>
-            <div className="animate-news-ticker relative w-full overflow-hidden rounded-full border border-[#7DD3FC]/70 bg-white/90 shadow-[0_8px_24px_rgba(2,132,199,0.14)] backdrop-blur-md flex items-center gap-3 py-2.5 pl-3 pr-4" role="region" aria-label="Company service announcement">
-              <span className="relative z-10 shrink-0 inline-flex items-center gap-1.5 rounded-full bg-[#0B192C] px-3 py-1.5 text-[10px] sm:text-[11px] font-extrabold uppercase tracking-wider text-white shadow-md">
-                <span className="material-symbols-outlined text-[14px] text-[#FBBF24]">campaign</span>
-                News Flash
-              </span>
+            <div className="animate-news-ticker relative w-full overflow-hidden rounded-full border border-[#7DD3FC]/70 bg-white/90 shadow-[0_8px_24px_rgba(2,132,199,0.14)] backdrop-blur-md flex items-center py-2.5 px-4" role="region" aria-label="Company service announcement">
               <div className="min-w-0 flex-1 overflow-hidden">
-                <div className="animate-news-ticker-track items-center text-[13px] sm:text-[14px] font-bold text-[#0B4770]">
-                  <span className="whitespace-nowrap pr-10">Serving Industrial corridors, IT Parks, Commercial High-rises, Roof Top &amp; Greenfield solar and Pharmaceutical plants across Karnataka with Class-1 turnkey electrical services and type-tested power equipment.</span>
-                  <span className="whitespace-nowrap pr-10" aria-hidden="true">Serving Industrial corridors, IT Parks, Commercial High-rises, Roof Top &amp; Greenfield solar and Pharmaceutical plants across Karnataka with Class-1 turnkey electrical services and type-tested power equipment.</span>
+                <div className="animate-news-ticker-track items-center text-[13px] sm:text-[14px] font-extrabold">
+                  <span className="animate-rgb-ticker-text whitespace-nowrap pr-10">Serving Industrial corridors, IT Parks, Commercial High-rises, Roof Top &amp; Greenfield solar and Pharmaceutical plants across Karnataka with Class-1 turnkey electrical services and type-tested power equipment.</span>
+                  <span className="animate-rgb-ticker-text whitespace-nowrap pr-10" aria-hidden="true">Serving Industrial corridors, IT Parks, Commercial High-rises, Roof Top &amp; Greenfield solar and Pharmaceutical plants across Karnataka with Class-1 turnkey electrical services and type-tested power equipment.</span>
                 </div>
               </div>
             </div>
